@@ -1,0 +1,45 @@
+name: Monitoraggio Giornaliero Prezzi Crociere
+
+on:
+  schedule:
+    # Tutti i giorni alle 07:00 UTC (08:00/09:00 ora italiana)
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  track-prices:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Installa dipendenze
+        run: python -m pip install -r requirements.txt
+
+      - name: Esegui test unitari
+        run: python -m unittest discover -s tests -v
+
+      - name: Raccolta prezzi crociere
+        run: python -m tracker run
+
+      - name: Salva storico e aggiorna dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history.json data/prices.csv docs/data/history.json docs/data/prices.csv
+          if git diff --cached --quiet; then
+            echo "Nessuna variazione da salvare."
+          else
+            git commit -m "chore: aggiornamento prezzi crociere ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

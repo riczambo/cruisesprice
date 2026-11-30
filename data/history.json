@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30T22:40:35Z",
+  "cruises": {
+    "msc-armonia-luglio-2027": {
+      "id": "msc-armonia-luglio-2027",
+      "name": "MSC Armonia - Adriatico (18 Lug 2027)",
+      "company": "MSC Crociere",
+      "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
+      "departure_date": "2027-07-18",
+      "target_price_eur": 780.0,
+      "notes": "Esempio MSC estate 2027 - partenza esatta 18 luglio",
+      "enabled": true,
+      "ship": "MSC Armonia",
+      "departure_port": "Venezia",
+      "duration_nights": 8,
+      "snapshots": [
+        {
+          "date": "2026-11-30",
+          "timestamp": "2026-11-30T22:40:31Z",
+          "price_eur": 879.0,
+          "cabin_prices": {
+            "interior": 879.0,
+            "exterior": 999.0,
+            "balcony": 1389.0,
+            "suite": 1589.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "BFPROMO",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    "msc-divina-luglio-2027": {
+      "id": "msc-divina-luglio-2027",
+      "name": "MSC Divina - Mediterraneo (23 Lug 2027)",
+      "company": "MSC Crociere",
+      "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
+      "departure_date": "2027-07-23",
+      "target_price_eur": 820.0,
+      "notes": "Esempio MSC estate 2027 - partenza esatta 23 luglio",
+      "enabled": true,
+      "ship": "MSC Divina",
+      "departure_port": "Civitavecchia - Roma",
+      "duration_nights": 8,
+      "snapshots": [
+        {
+          "date": "2026-11-30",
+          "timestamp": "2026-11-30T22:40:33Z",
+          "price_eur": 899.0,
+          "cabin_prices": {
+            "interior": 899.0,
+            "exterior": 1009.0,
+            "balcony": 1109.0,
+            "suite": 1449.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "BFPROMO",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    "costa-smeralda-luglio-2027": {
+      "id": "costa-smeralda-luglio-2027",
+      "name": "Costa Smeralda - Mediterraneo (15 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
+      "departure_date": "2027-07-15",
+      "target_price_eur": 850.0,
+      "notes": "Esempio Costa estate 2027 - partenza esatta 15 luglio",
+      "enabled": true,
+      "ship": "Costa Smeralda",
+      "departure_port": "Civitavecchia - Roma",
+      "duration_nights": 8,
+      "snapshots": [
+        {
+          "date": "2026-11-30",
+          "timestamp": "2026-11-30T22:40:34Z",
+          "price_eur": 949.0,
+          "cabin_prices": {
+            "interior": 949.0,
+            "exterior": 1129.0,
+            "balcony": 1249.0,
+            "suite": 2619.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMO",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    "costa-toscana-luglio-2027": {
+      "id": "costa-toscana-luglio-2027",
+      "name": "Costa Toscana - Mediterraneo (16 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
+      "departure_date": "2027-07-16",
+      "target_price_eur": 950.0,
+      "notes": "Esempio Costa estate 2027 - partenza esatta 16 luglio",
+      "enabled": true,
+      "ship": "Costa Toscana",
+      "departure_port": "Civitavecchia - Roma",
+      "duration_nights": 8,
+      "snapshots": [
+        {
+          "date": "2026-11-30",
+          "timestamp": "2026-11-30T22:40:34Z",
+          "price_eur": 1079.0,
+          "cabin_prices": {
+            "interior": 1079.0,
+            "exterior": 1309.0,
+            "balcony": 1429.0,
+            "suite": 2569.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    }
+  }
+}

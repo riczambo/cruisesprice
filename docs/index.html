@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controlla Prezzi Crociere — MSC &amp; Costa</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">⚓</span>
+        <div>
+          <h1>Controlla Prezzi Crociere</h1>
+          <p class="subtitle">Monitoraggio giornaliero prezzi per singole partenze MSC Crociere &amp; Costa Crociere</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="last-updated" class="badge badge-muted">Caricamento...</span>
+        <button id="btn-export-selected" class="btn btn-secondary" type="button" title="Scarica CSV della crociera selezionata">
+          ⬇ CSV Crociera
+        </button>
+        <button id="btn-export-all" class="btn btn-primary" type="button" title="Scarica CSV completo di tutte le crociere">
+          ⬇ CSV Completo
+        </button>
+        <button id="btn-theme" class="btn btn-icon" type="button" title="Cambia tema chiaro/scuro" aria-label="Cambia tema">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="error-banner" class="alert alert-error hidden"></div>
+    <div id="info-banner" class="alert alert-info hidden"></div>
+
+    <!-- Controlli principali -->
+    <section class="controls-bar card">
+      <div class="control-group">
+        <label for="cruise-select">Crociera selezionata</label>
+        <select id="cruise-select"></select>
+      </div>
+
+      <div class="control-group">
+        <label>Modalità grafico</label>
+        <div class="segmented" role="group" aria-label="Modalità grafico">
+          <button type="button" class="seg-btn active" data-mode="single">Singola Crociera</button>
+          <button type="button" class="seg-btn" data-mode="compare">Confronto</button>
+        </div>
+      </div>
+
+      <div class="control-group" id="compare-metric-group" style="display: none;">
+        <label>Metrica confronto</label>
+        <div class="segmented" role="group" aria-label="Metrica confronto">
+          <button type="button" class="seg-btn active" data-metric="eur">Prezzo (€)</button>
+          <button type="button" class="seg-btn" data-metric="pct">Variazione (%)</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>Intervallo</label>
+        <div class="segmented" role="group" aria-label="Intervallo temporale">
+          <button type="button" class="range-btn active" data-range="all">Tutto</button>
+          <button type="button" class="range-btn" data-range="90">90g</button>
+          <button type="button" class="range-btn" data-range="30">30g</button>
+          <button type="button" class="range-btn" data-range="7">7g</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" aria-label="Indicatori chiave">
+      <article class="card kpi-card">
+        <span class="kpi-label">Prezzo attuale</span>
+        <strong id="kpi-current" class="kpi-value">—</strong>
+        <span id="kpi-current-sub" class="kpi-sub">—</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Min / Max storico</span>
+        <strong id="kpi-minmax" class="kpi-value">—</strong>
+        <span id="kpi-avg" class="kpi-sub">—</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Variazione dal 1° rilevamento</span>
+        <strong id="kpi-delta" class="kpi-value">—</strong>
+        <span id="kpi-delta-sub" class="kpi-sub">—</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Target &amp; Giorni monitorati</span>
+        <strong id="kpi-target" class="kpi-value">—</strong>
+        <span id="kpi-days" class="kpi-sub">—</span>
+      </article>
+    </section>
+
+    <!-- Grafico -->
+    <section class="card chart-card">
+      <div class="card-header">
+        <div>
+          <h2 id="chart-title">Andamento Prezzi</h2>
+          <p id="chart-subtitle" class="muted">Storico giornaliero in EUR per persona</p>
+        </div>
+        <div id="cabin-toggles" class="cabin-toggles">
+          <label class="chip-toggle"><input type="checkbox" data-series="min" checked /> Minimo</label>
+          <label class="chip-toggle"><input type="checkbox" data-series="interior" checked /> Interna</label>
+          <label class="chip-toggle"><input type="checkbox" data-series="exterior" checked /> Esterna</label>
+          <label class="chip-toggle"><input type="checkbox" data-series="balcony" checked /> Balcone</label>
+          <label class="chip-toggle"><input type="checkbox" data-series="suite" /> Suite</label>
+        </div>
+        <div id="compare-toggles" class="cabin-toggles hidden"></div>
+      </div>
+      <div class="chart-wrapper">
+        <canvas id="price-chart"></canvas>
+      </div>
+    </section>
+
+    <!-- Riepilogo tutte le crociere -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2>Tutte le crociere monitorate</h2>
+          <p class="muted">Clicca su una riga per aprire il relativo grafico dettagliato</p>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="data-table" id="summary-table">
+          <thead>
+            <tr>
+              <th>Compagnia</th>
+              <th>Crociera</th>
+              <th>Partenza</th>
+              <th>Prezzo Attuale</th>
+              <th>Min / Max</th>
+              <th>Var.</th>
+              <th>Target</th>
+              <th>Stato</th>
+              <th>Azioni</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Storico giornaliero crociera selezionata -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2 id="history-title">Storico giornaliero</h2>
+          <p class="muted">Tutti i rilevamenti salvati giorno per giorno</p>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="data-table" id="history-table">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Minimo</th>
+              <th>Interna</th>
+              <th>Esterna</th>
+              <th>Balcone</th>
+              <th>Suite</th>
+              <th>Pacchetto Volo</th>
+              <th>Tariffa</th>
+              <th>Riempimento</th>
+              <th>Stato</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>Dati aggiornati automaticamente via GitHub Actions • <a href="./data/prices.csv" download>Scarica prices.csv grezzo</a></span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
