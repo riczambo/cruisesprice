@@ -20,7 +20,6 @@
     compareMetric: "eur", // "eur" | "pct"
     rangeDays: "all", // "all" | "90" | "30" | "7"
     visibleSeries: {
-      min: true,
       interior: true,
       exterior: true,
       balcony: true,
@@ -255,18 +254,11 @@
 
       const seriesDefs = [
         {
-          key: "min",
-          label: "Minimo (Solo Crociera)",
-          color: "#0284c7",
-          extract: (s) => s.price_eur,
-          width: 3,
-        },
-        {
           key: "interior",
           label: "Interna",
           color: "#059669",
           extract: (s) => s.cabin_prices?.interior,
-          width: 2,
+          width: 2.5,
         },
         {
           key: "exterior",
@@ -309,16 +301,35 @@
           spanGaps: true,
         });
       }
+
+      // Fallback se una crociera ha solo price_eur senza dettaglio cabine
+      if (!datasets.length) {
+        const fallbackPts = snaps
+          .map((s) => ({ x: s.date, y: s.price_eur }))
+          .filter((p) => p.y !== null && p.y !== undefined);
+        if (fallbackPts.length) {
+          datasets.push({
+            label: "Prezzo (Solo Crociera)",
+            data: fallbackPts,
+            borderColor: "#0284c7",
+            backgroundColor: "#0284c7",
+            borderWidth: 2.5,
+            pointRadius: fallbackPts.length <= 3 ? 5 : 3,
+            pointHoverRadius: 6,
+            tension: 0.2,
+          });
+        }
+      }
     } else {
       els.chartTitle.textContent = "Confronto Multi-Crociera";
       yLabel =
         state.compareMetric === "pct"
           ? "Variazione % dal 1° rilevamento"
-          : "Prezzo Minimo (€ / persona)";
+          : "Prezzo (€ / persona)";
       els.chartSubtitle.textContent =
         state.compareMetric === "pct"
           ? "Andamento percentuale relativo rispetto al primo giorno di monitoraggio"
-          : "Confronto diretto prezzi minimi in EUR";
+          : "Confronto diretto prezzi in EUR";
 
       state.cruises.forEach((c, idx) => {
         if (!state.compareIds.has(c.id)) return;
@@ -478,7 +489,6 @@
         return `
           <tr>
             <td><strong>${fmtDate(s.date)}</strong></td>
-            <td><strong>${fmtEur(s.price_eur)}</strong></td>
             <td>${fmtEur(cp.interior)}</td>
             <td>${fmtEur(cp.exterior)}</td>
             <td>${fmtEur(cp.balcony)}</td>
