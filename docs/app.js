@@ -49,8 +49,8 @@
     kpiAvg: document.getElementById("kpi-avg"),
     kpiDelta: document.getElementById("kpi-delta"),
     kpiDeltaSub: document.getElementById("kpi-delta-sub"),
-    kpiTarget: document.getElementById("kpi-target"),
     kpiDays: document.getElementById("kpi-days"),
+    kpiDaysSub: document.getElementById("kpi-days-sub"),
     btnExportSelected: document.getElementById("btn-export-selected"),
     btnExportAll: document.getElementById("btn-export-all"),
     btnTheme: document.getElementById("btn-theme"),
@@ -208,18 +208,16 @@
           : "Prezzo invariato";
     }
 
-    if (cruise.target_price_eur) {
-      const hit = st.current !== null && st.current <= cruise.target_price_eur;
-      els.kpiTarget.textContent = fmtEur(cruise.target_price_eur);
-      els.kpiTarget.style.color = hit ? "var(--success)" : "var(--text)";
-      els.kpiDays.textContent = hit
-        ? `Target raggiunto! • ${st.count} giorni`
-        : `Sopra target • ${st.count} giorni`;
-    } else {
-      els.kpiTarget.textContent = "Non impostato";
-      els.kpiTarget.style.color = "var(--text)";
-      els.kpiDays.textContent = `${st.count} giorni monitorati`;
+    els.kpiDays.textContent = `${st.count} ${st.count === 1 ? "giorno" : "giorni"}`;
+    let hostLabel = "";
+    try {
+      hostLabel = new URL(cruise.url).hostname.replace(/^www\./, "");
+    } catch {
+      hostLabel = "";
     }
+    els.kpiDaysSub.textContent = hostLabel
+      ? `Fonte prezzi: ${hostLabel}`
+      : `${st.validCount} rilevamenti validi`;
 
     if (st.count <= 1) {
       els.infoBanner.classList.remove("hidden");
@@ -309,27 +307,6 @@
           pointHoverRadius: 6,
           tension: 0.2,
           spanGaps: true,
-        });
-      }
-
-      if (cruise.target_price_eur && snaps.length) {
-        const firstDate = snaps[0].date;
-        const lastDate = snaps[snaps.length - 1].date;
-        const targetPts =
-          firstDate === lastDate
-            ? [{ x: firstDate, y: cruise.target_price_eur }]
-            : [
-                { x: firstDate, y: cruise.target_price_eur },
-                { x: lastDate, y: cruise.target_price_eur },
-              ];
-        datasets.push({
-          label: `Target (${fmtEur(cruise.target_price_eur)})`,
-          data: targetPts,
-          borderColor: "#10b981",
-          borderDash: [6, 6],
-          borderWidth: 2,
-          pointRadius: 0,
-          fill: false,
         });
       }
     } else {
@@ -439,30 +416,31 @@
           deltaBadge = `<span class="badge ${cls}">${sign}${st.deltaPct.toFixed(1)}%</span>`;
         }
 
-        const targetCell = c.target_price_eur
-          ? st.current !== null && st.current <= c.target_price_eur
-            ? `<span class="badge badge-ok">≤ ${fmtEur(c.target_price_eur)}</span>`
-            : fmtEur(c.target_price_eur)
-          : "—";
-
         const lastStatus = st.latest?.status || "pending";
         const statusBadge =
           lastStatus === "ok"
             ? '<span class="badge badge-ok">OK</span>'
             : `<span class="badge badge-warn">${escapeHtml(lastStatus)}</span>`;
 
+        let sourceHost = "";
+        try {
+          sourceHost = new URL(c.url).hostname.replace(/^www\./, "");
+        } catch {
+          sourceHost = "";
+        }
+        const offerHref = c.offer_url || c.url;
+
         return `
           <tr class="${selectedClass}" data-cruise-id="${escapeHtml(c.id)}">
-            <td><span class="badge ${badgeClass}">${escapeHtml(c.company)}</span></td>
+            <td><span class="badge ${badgeClass}">${escapeHtml(c.company)}</span><br><span class="muted">${escapeHtml(sourceHost)}</span></td>
             <td><strong>${escapeHtml(c.name)}</strong><br><span class="muted">${escapeHtml(c.ship || "")}</span></td>
             <td>${fmtDate(c.departure_date)}<br><span class="muted">${escapeHtml(c.departure_port || "")}</span></td>
             <td><strong>${fmtEur(st.current)}</strong></td>
             <td>${st.min !== null ? `${fmtEur(st.min)} / ${fmtEur(st.max)}` : "—"}</td>
             <td>${deltaBadge}</td>
-            <td>${targetCell}</td>
             <td>${statusBadge}</td>
             <td class="actions-cell">
-              <a class="btn btn-sm" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Offerta ↗</a>
+              <a class="btn btn-sm" href="${escapeHtml(offerHref)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Offerta ↗</a>
               <button class="btn btn-sm" type="button" data-csv-id="${escapeHtml(c.id)}" onclick="event.stopPropagation()">CSV</button>
             </td>
           </tr>

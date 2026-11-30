@@ -16,7 +16,7 @@ class CruiseConfig:
     url: str
     adapter: str = "auto"
     departure_date: str | None = None
-    target_price_eur: float | None = None
+    offer_url: str | None = None
     price_selector: str | None = None
     notes: str = ""
     enabled: bool = True

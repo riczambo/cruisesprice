@@ -1,33 +1,34 @@
 # ⚓ Controlla Prezzi Crociere (MSC & Costa)
 
-Sistema automatico per monitorare **giorno per giorno** i prezzi di singole crociere **MSC Crociere** e **Costa Crociere**, salvare lo storico in JSON/CSV e visualizzare l'andamento estivo su una **dashboard web su GitHub Pages**.
+Sistema automatico per monitorare **giorno per giorno** i prezzi di singole crociere **Costa Crociere** e **MSC Crociere**, salvare lo storico in JSON/CSV e visualizzare l'andamento estivo su una **dashboard web su GitHub Pages**.
 
 ## Cosa fa
 
 - **Raccolta automatica giornaliera** tramite **GitHub Actions** (ogni mattina alle 07:00 UTC + avvio manuale `workflow_dispatch`).
-- **Prezzi per singola data di partenza** (es. `2027-07-18`): estrae il prezzo minimo solo crociera, eventuali pacchetti volo e il dettaglio per categoria cabina (**Interna, Esterna, Balcone, Suite**), oltre a tariffa e percentuale di riempimento.
+- **Prezzi ufficiali Costa Crociere** direttamente da `www.costacrociere.it` (con link **"Offerta ↗"** diretto alla pagina ufficiale della singola crociera).
+- **Prezzi MSC Crociere** tramite `crocierissime.it` (con dettaglio per categoria cabina: **Interna, Esterna, Balcone, Suite**).
 - **Storico persistente nel repository**:
   - `data/history.json` (e copia sincronizzata in `docs/data/history.json`)
   - `data/prices.csv` (e `docs/data/prices.csv`, codifica UTF-8 con BOM pronta per Excel)
 - **Dashboard Web interattiva (`docs/`)** con:
-  - Grafico temporale della singola crociera (con curve per categoria cabina e linea **Prezzo Target**)
+  - Grafico temporale della singola crociera (con curve attivabili per categoria cabina)
   - Modalità **Confronto Multi-Crociera** (in € o variazione %)
   - Filtri intervallo (`Tutto`, `90g`, `30g`, `7g`) e tema Chiaro/Scuro
   - Export **CSV singola crociera** o **CSV completo** direttamente dal browser
 
-> **Nota tecnica su MSC & Costa**: i domini diretti `msccrociere.it` e `costacrociere.it` applicano blocchi anti-bot (HTTP 401/403) verso gli IP cloud di GitHub Actions. L'adapter principale legge quindi i dati pubblici strutturati di `crocierissime.it` (che aggrega ufficialmente le partenze MSC e Costa in EUR con tutte le categorie cabina), garantendo esecuzioni stabili nel cloud. È comunque incluso un adapter generico HTML/JSON-LD per altri URL.
+> **Nota trasparente su `msccrociere.it` vs `costacrociere.it`**:
+> - **`costacrociere.it`** espone API pubbliche accessibili senza blocchi anti-bot: prezzi e link puntano direttamente al sito ufficiale Costa.
+> - **`msccrociere.it`** blocca con protezione Akamai (`HTTP 401 Unauthorized`) sia le richieste HTTP sia i browser headless automatici come quelli usati su GitHub Actions. Per le crociere MSC il tracker usa quindi i dati pubblici di `crocierissime.it` (che aggrega le partenze MSC in EUR). Se preferisci monitorare solo crociere ufficiali Costa, ti basta rimuovere o disabilitare (`"enabled": false`) le voci MSC in `config/cruises.json`.
 
 ---
 
 ## Avvio rapido su GitHub (gratis, anche a PC spento)
 
-1. **Crea un repository su GitHub** e carica questa cartella (`git init`, `git add .`, `git commit -m "init"`, `git push`).
-2. **Abilita i permessi di scrittura per GitHub Actions** (di solito già attivi grazie a `permissions: contents: write` nel workflow; se servisse, controlla *Settings → Actions → General → Workflow permissions → Read and write permissions*).
-3. **Attiva GitHub Pages**:
+1. **Abilita GitHub Pages**:
    - Vai su **Settings → Pages**
    - In *Build and deployment → Source*, scegli **Deploy from a branch**
    - Seleziona il branch `main` e la cartella **`/docs`**, poi clicca **Save**.
-4. **Primo test manuale**:
+2. **Primo test manuale**:
    - Vai su **Actions → Monitoraggio Giornaliero Prezzi Crociere → Run workflow**.
    - Dopo ~30 secondi troverai i nuovi dati committati e la tua dashboard online all'indirizzo `https://<tuo-utente>.github.io/<tuo-repo>/`.
 
@@ -40,32 +41,30 @@ Sistema automatico per monitorare **giorno per giorno** i prezzi di singole croc
 ```bash
 pip install -r requirements.txt
 
-# Cerca crociere MSC di luglio
-python -m tracker search --company msc --month luglio
+# Cerca crociere ufficiali Costa di luglio (restituisce URL costacrociere.it)
+python -m tracker search --company costa --month luglio
 
-# Cerca crociere Costa per nave (es. Smeralda o Toscana)
-python -m tracker search --company costa --query smeralda
+# Cerca crociere MSC di luglio (restituisce URL crocierissime.it)
+python -m tracker search --company msc --month luglio
 ```
 
 ### 2. Modifica `config/cruises.json`
 
-Aggiungi o modifica le voci in [`config/cruises.json`](config/cruises.json):
+Esempio per una partenza **Costa Crociere** dal sito ufficiale:
 
 ```json
 {
-  "id": "msc-armonia-luglio-2027",
-  "name": "MSC Armonia - Adriatico (18 Lug 2027)",
-  "company": "MSC Crociere",
-  "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
-  "departure_date": "2027-07-18",
-  "target_price_eur": 780,
-  "notes": "Partenza specifica estiva",
+  "id": "costa-smeralda-luglio-2027",
+  "name": "Costa Smeralda - Mediterraneo (15 Lug 2027)",
+  "company": "Costa Crociere",
+  "url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
+  "departure_date": "2027-07-15",
   "enabled": true
 }
 ```
 
-- `departure_date` (consigliato): fissa la **data esatta di partenza** (`YYYY-MM-DD`) così il grafico segue sempre la **stessa identica crociera**. Se omesso, viene tracciata la partenza più economica dell'itinerario.
-- `target_price_eur` (opzionale): mostra una linea tratteggiata verde sul grafico.
+- `departure_date`: fissa la **data esatta di partenza** (`YYYY-MM-DD`) così il grafico segue sempre la **stessa identica crociera**.
+- `offer_url` (opzionale): se impostato, il pulsante **"Offerta ↗"** nella dashboard apre questo URL invece di `url`.
 
 ---
 

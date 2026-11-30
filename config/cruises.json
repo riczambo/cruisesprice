@@ -1,13 +1,30 @@
 {
   "cruises": [
     {
+      "id": "costa-smeralda-luglio-2027",
+      "name": "Costa Smeralda - Mediterraneo (15 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
+      "departure_date": "2027-07-15",
+      "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
+      "enabled": true
+    },
+    {
+      "id": "costa-toscana-luglio-2027",
+      "name": "Costa Toscana - Mediterraneo (16 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
+      "departure_date": "2027-07-16",
+      "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
+      "enabled": true
+    },
+    {
       "id": "msc-armonia-luglio-2027",
       "name": "MSC Armonia - Adriatico (18 Lug 2027)",
       "company": "MSC Crociere",
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
       "departure_date": "2027-07-18",
-      "target_price_eur": 780,
-      "notes": "Esempio MSC estate 2027 - partenza esatta 18 luglio",
+      "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
       "enabled": true
     },
     {
@@ -16,28 +33,7 @@
       "company": "MSC Crociere",
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
       "departure_date": "2027-07-23",
-      "target_price_eur": 820,
-      "notes": "Esempio MSC estate 2027 - partenza esatta 23 luglio",
-      "enabled": true
-    },
-    {
-      "id": "costa-smeralda-luglio-2027",
-      "name": "Costa Smeralda - Mediterraneo (15 Lug 2027)",
-      "company": "Costa Crociere",
-      "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
-      "departure_date": "2027-07-15",
-      "target_price_eur": 850,
-      "notes": "Esempio Costa estate 2027 - partenza esatta 15 luglio",
-      "enabled": true
-    },
-    {
-      "id": "costa-toscana-luglio-2027",
-      "name": "Costa Toscana - Mediterraneo (16 Lug 2027)",
-      "company": "Costa Crociere",
-      "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
-      "departure_date": "2027-07-16",
-      "target_price_eur": 950,
-      "notes": "Esempio Costa estate 2027 - partenza esatta 16 luglio",
+      "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
       "enabled": true
     }
   ]

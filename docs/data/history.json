@@ -2,14 +2,80 @@
   "schema_version": 1,
   "updated_at": "2026-11-30T22:53:28Z",
   "cruises": {
+    "costa-smeralda-luglio-2027": {
+      "id": "costa-smeralda-luglio-2027",
+      "name": "Costa Smeralda - Mediterraneo (15 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
+      "offer_url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
+      "departure_date": "2027-07-15",
+      "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
+      "enabled": true,
+      "ship": "Costa Smeralda",
+      "departure_port": "Civitavecchia | Roma",
+      "duration_nights": 7,
+      "snapshots": [
+        {
+          "date": "2026-12-01",
+          "timestamp": "2026-11-30T23:03:36Z",
+          "price_eur": 949.0,
+          "cabin_prices": {
+            "interior": 949.0,
+            "exterior": null,
+            "balcony": null,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "Cabina Interna",
+          "fare_type": "PROMO",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    "costa-toscana-luglio-2027": {
+      "id": "costa-toscana-luglio-2027",
+      "name": "Costa Toscana - Mediterraneo (16 Lug 2027)",
+      "company": "Costa Crociere",
+      "url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
+      "offer_url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
+      "departure_date": "2027-07-16",
+      "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
+      "enabled": true,
+      "ship": "Costa Toscana",
+      "departure_port": "Civitavecchia | Roma",
+      "duration_nights": 7,
+      "snapshots": [
+        {
+          "date": "2026-12-01",
+          "timestamp": "2026-11-30T23:03:38Z",
+          "price_eur": 1079.0,
+          "cabin_prices": {
+            "interior": 1079.0,
+            "exterior": null,
+            "balcony": null,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "Cabina Interna",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
     "msc-armonia-luglio-2027": {
       "id": "msc-armonia-luglio-2027",
       "name": "MSC Armonia - Adriatico (18 Lug 2027)",
       "company": "MSC Crociere",
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
+      "offer_url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
       "departure_date": "2027-07-18",
-      "target_price_eur": 780.0,
-      "notes": "Esempio MSC estate 2027 - partenza esatta 18 luglio",
+      "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
       "enabled": true,
       "ship": "MSC Armonia",
       "departure_port": "Venezia",
@@ -40,9 +106,9 @@
       "name": "MSC Divina - Mediterraneo (23 Lug 2027)",
       "company": "MSC Crociere",
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
+      "offer_url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
       "departure_date": "2027-07-23",
-      "target_price_eur": 820.0,
-      "notes": "Esempio MSC estate 2027 - partenza esatta 23 luglio",
+      "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
       "enabled": true,
       "ship": "MSC Divina",
       "departure_port": "Civitavecchia - Roma",

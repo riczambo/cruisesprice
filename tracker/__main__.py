@@ -93,8 +93,7 @@ def cmd_list(args: argparse.Namespace) -> int:
     cruises = load_cruises_config(args.config)
     for c in cruises:
         state = "ON " if c.enabled else "OFF"
-        target = f" | target <= {c.target_price_eur} EUR" if c.target_price_eur else ""
-        print(f"[{state}] {c.id}: {c.name} ({c.company}, partenza={c.departure_date or 'auto'}{target})")
+        print(f"[{state}] {c.id}: {c.name} ({c.company}, partenza={c.departure_date or 'auto'})")
         print(f"      {c.url}")
     return 0
 

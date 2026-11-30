@@ -64,8 +64,8 @@ def upsert_snapshot(
             "name": cruise.name,
             "company": snapshot.company or cruise.company,
             "url": cruise.url,
+            "offer_url": cruise.offer_url or cruise.url,
             "departure_date": snapshot.departure_date or cruise.departure_date,
-            "target_price_eur": cruise.target_price_eur,
             "notes": cruise.notes,
             "enabled": cruise.enabled,
             "ship": snapshot.ship,
@@ -78,7 +78,8 @@ def upsert_snapshot(
         entry["name"] = cruise.name
         entry["company"] = snapshot.company or cruise.company
         entry["url"] = cruise.url
-        entry["target_price_eur"] = cruise.target_price_eur
+        entry["offer_url"] = cruise.offer_url or cruise.url
+        entry.pop("target_price_eur", None)
         entry["notes"] = cruise.notes
         entry["enabled"] = cruise.enabled
         if snapshot.departure_date or cruise.departure_date:

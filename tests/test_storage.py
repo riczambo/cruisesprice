@@ -17,9 +17,8 @@ class TestStorage(unittest.TestCase):
             id="costa-1",
             name="Costa Smeralda",
             company="Costa Crociere",
-            url="https://www.crocierissime.it/offerta-crociere/example-123",
+            url="https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
             departure_date="2027-07-15",
-            target_price_eur=850.0,
         )
         history = {"schema_version": 1, "updated_at": None, "cruises": {}}
 
