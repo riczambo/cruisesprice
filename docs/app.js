@@ -1,25 +1,12 @@
 (() => {
   const HISTORY_URL = "./data/history.json";
 
-  const PALETTE = [
-    "#0284c7",
-    "#d97706",
-    "#059669",
-    "#7c3aed",
-    "#e11d48",
-    "#0d9488",
-    "#2563eb",
-    "#ca8a04",
-  ];
-
   const state = {
     history: null,
     cruises: [],
     companyFilter: "all", // "all" | "costa" | "msc"
     monthFilter: "all", // "all" | "2027-07" | "2027-09"
     selectedId: null,
-    mode: "single", // "single" | "compare"
-    compareMetric: "eur", // "eur" | "pct"
     rangeDays: "all", // "all" | "90" | "30" | "7"
     visibleSeries: {
       interior: true,
@@ -27,7 +14,6 @@
       balcony: true,
       suite: false,
     },
-    compareIds: new Set(),
     chart: null,
   };
 
@@ -38,9 +24,7 @@
     companyFilter: document.getElementById("company-filter"),
     monthFilter: document.getElementById("month-filter"),
     cruiseSelect: document.getElementById("cruise-select"),
-    compareMetricGroup: document.getElementById("compare-metric-group"),
     cabinToggles: document.getElementById("cabin-toggles"),
-    compareToggles: document.getElementById("compare-toggles"),
     chartTitle: document.getElementById("chart-title"),
     chartSubtitle: document.getElementById("chart-subtitle"),
     historyTitle: document.getElementById("history-title"),
@@ -50,12 +34,8 @@
     kpiCurrentSub: document.getElementById("kpi-current-sub"),
     kpiMinMax: document.getElementById("kpi-minmax"),
     kpiAvg: document.getElementById("kpi-avg"),
-    kpiDelta: document.getElementById("kpi-delta"),
-    kpiDeltaSub: document.getElementById("kpi-delta-sub"),
     kpiDays: document.getElementById("kpi-days"),
     kpiDaysSub: document.getElementById("kpi-days-sub"),
-    btnExportSelected: document.getElementById("btn-export-selected"),
-    btnExportAll: document.getElementById("btn-export-all"),
   };
 
   function fmtEur(val) {
@@ -155,7 +135,7 @@
     );
   }
 
-  function renderSelectAndToggles() {
+  function renderSelect() {
     const filtered = getFilteredCruises();
     if (filtered.length && !filtered.some((c) => c.id === state.selectedId)) {
       state.selectedId = filtered[0].id;
@@ -170,23 +150,6 @@
     if (state.selectedId) {
       els.cruiseSelect.value = state.selectedId;
     }
-
-    els.compareToggles.innerHTML = filtered
-      .map((c, idx) => {
-        const checked = state.compareIds.has(c.id) ? "checked" : "";
-        const color = PALETTE[idx % PALETTE.length];
-        return `<label class="chip-toggle"><input type="checkbox" data-compare-id="${escapeHtml(c.id)}" ${checked} /><span style="width:10px;height:10px;border-radius:50%;background:${color};display:inline-block;"></span>${escapeHtml(c.name)}</label>`;
-      })
-      .join("");
-
-    els.compareToggles.querySelectorAll("input[data-compare-id]").forEach((cb) => {
-      cb.addEventListener("change", (e) => {
-        const id = e.target.getAttribute("data-compare-id");
-        if (e.target.checked) state.compareIds.add(id);
-        else state.compareIds.delete(id);
-        renderChart();
-      });
-    });
   }
 
   function renderKPIs() {
@@ -206,21 +169,6 @@
       st.min !== null ? `${fmtEur(st.min)} / ${fmtEur(st.max)}` : "—";
     els.kpiAvg.textContent =
       st.avg !== null ? `Media storica: ${fmtEur(Math.round(st.avg))}` : "Nessun dato valido";
-
-    if (st.deltaEur !== null && st.validCount > 1) {
-      const sign = st.deltaEur > 0 ? "+" : "";
-      els.kpiDelta.textContent = `${sign}${fmtEur(st.deltaEur)} (${sign}${st.deltaPct.toFixed(1)}%)`;
-      els.kpiDelta.style.color =
-        st.deltaEur < 0 ? "var(--success)" : st.deltaEur > 0 ? "var(--danger)" : "var(--text)";
-      els.kpiDeltaSub.textContent = `Dal ${fmtDate(cruise.snapshots[0].date)}`;
-    } else {
-      els.kpiDelta.textContent = "0 € (0.0%)";
-      els.kpiDelta.style.color = "var(--text)";
-      els.kpiDeltaSub.textContent =
-        st.validCount <= 1
-          ? "In attesa del 2° giorno di rilevamento"
-          : "Prezzo invariato";
-    }
 
     els.kpiDays.textContent = `${st.count} ${st.count === 1 ? "giorno" : "giorni"}`;
     let hostLabel = "";
@@ -246,130 +194,91 @@
     const ctx = document.getElementById("price-chart");
     if (!ctx) return;
 
+    const cruise = getSelectedCruise();
+    if (!cruise) return;
+
     const gridColor = "rgba(148, 163, 184, 0.14)";
     const textColor = "#cbd5e1";
 
+    els.chartTitle.textContent = `Andamento Prezzi — ${cruise.name}`;
+    els.chartSubtitle.textContent = [
+      cruise.company,
+      cruise.ship,
+      cruise.departure_date ? `Partenza ${fmtDate(cruise.departure_date)}` : null,
+    ]
+      .filter(Boolean)
+      .join(" • ");
+
+    const snaps = filterByRange(cruise.snapshots || []).filter((s) => s.status === "ok");
     const datasets = [];
-    let yLabel = "Prezzo (€ / persona)";
 
-    if (state.mode === "single") {
-      const cruise = getSelectedCruise();
-      if (!cruise) return;
-      els.chartTitle.textContent = `Andamento Prezzi — ${cruise.name}`;
-      els.chartSubtitle.textContent = [
-        cruise.company,
-        cruise.ship,
-        cruise.departure_date ? `Partenza ${fmtDate(cruise.departure_date)}` : null,
-      ]
-        .filter(Boolean)
-        .join(" • ");
+    const seriesDefs = [
+      {
+        key: "interior",
+        label: "Interna",
+        color: "#059669",
+        extract: (s) => s.cabin_prices?.interior,
+        width: 2.5,
+      },
+      {
+        key: "exterior",
+        label: "Esterna",
+        color: "#d97706",
+        extract: (s) => s.cabin_prices?.exterior,
+        width: 2,
+      },
+      {
+        key: "balcony",
+        label: "Balcone",
+        color: "#7c3aed",
+        extract: (s) => s.cabin_prices?.balcony,
+        width: 2,
+      },
+      {
+        key: "suite",
+        label: "Suite",
+        color: "#e11d48",
+        extract: (s) => s.cabin_prices?.suite,
+        width: 2,
+      },
+    ];
 
-      const snaps = filterByRange(cruise.snapshots || []).filter((s) => s.status === "ok");
+    for (const def of seriesDefs) {
+      if (!state.visibleSeries[def.key]) continue;
+      const pts = snaps
+        .map((s) => ({ x: s.date, y: def.extract(s) }))
+        .filter((p) => p.y !== null && p.y !== undefined);
+      if (!pts.length) continue;
+      datasets.push({
+        label: def.label,
+        data: pts,
+        borderColor: def.color,
+        backgroundColor: def.color,
+        borderWidth: def.width,
+        pointRadius: pts.length <= 3 ? 5 : 3,
+        pointHoverRadius: 6,
+        tension: 0.2,
+        spanGaps: true,
+      });
+    }
 
-      const seriesDefs = [
-        {
-          key: "interior",
-          label: "Interna",
-          color: "#059669",
-          extract: (s) => s.cabin_prices?.interior,
-          width: 2.5,
-        },
-        {
-          key: "exterior",
-          label: "Esterna",
-          color: "#d97706",
-          extract: (s) => s.cabin_prices?.exterior,
-          width: 2,
-        },
-        {
-          key: "balcony",
-          label: "Balcone",
-          color: "#7c3aed",
-          extract: (s) => s.cabin_prices?.balcony,
-          width: 2,
-        },
-        {
-          key: "suite",
-          label: "Suite",
-          color: "#e11d48",
-          extract: (s) => s.cabin_prices?.suite,
-          width: 2,
-        },
-      ];
-
-      for (const def of seriesDefs) {
-        if (!state.visibleSeries[def.key]) continue;
-        const pts = snaps
-          .map((s) => ({ x: s.date, y: def.extract(s) }))
-          .filter((p) => p.y !== null && p.y !== undefined);
-        if (!pts.length) continue;
+    // Fallback se una crociera ha solo price_eur senza dettaglio cabine
+    if (!datasets.length) {
+      const fallbackPts = snaps
+        .map((s) => ({ x: s.date, y: s.price_eur }))
+        .filter((p) => p.y !== null && p.y !== undefined);
+      if (fallbackPts.length) {
         datasets.push({
-          label: def.label,
-          data: pts,
-          borderColor: def.color,
-          backgroundColor: def.color,
-          borderWidth: def.width,
-          pointRadius: pts.length <= 3 ? 5 : 3,
+          label: "Prezzo (Solo Crociera)",
+          data: fallbackPts,
+          borderColor: "#38bdf8",
+          backgroundColor: "#38bdf8",
+          borderWidth: 2.5,
+          pointRadius: fallbackPts.length <= 3 ? 5 : 3,
           pointHoverRadius: 6,
           tension: 0.2,
-          spanGaps: true,
         });
       }
-
-      // Fallback se una crociera ha solo price_eur senza dettaglio cabine
-      if (!datasets.length) {
-        const fallbackPts = snaps
-          .map((s) => ({ x: s.date, y: s.price_eur }))
-          .filter((p) => p.y !== null && p.y !== undefined);
-        if (fallbackPts.length) {
-          datasets.push({
-            label: "Prezzo (Solo Crociera)",
-            data: fallbackPts,
-            borderColor: "#0284c7",
-            backgroundColor: "#0284c7",
-            borderWidth: 2.5,
-            pointRadius: fallbackPts.length <= 3 ? 5 : 3,
-            pointHoverRadius: 6,
-            tension: 0.2,
-          });
-        }
-      }
-    } else {
-      els.chartTitle.textContent = "Confronto Multi-Crociera";
-      yLabel =
-        state.compareMetric === "pct"
-          ? "Variazione % dal 1° rilevamento"
-          : "Prezzo (€ / persona)";
-      els.chartSubtitle.textContent =
-        state.compareMetric === "pct"
-          ? "Andamento percentuale relativo rispetto al primo giorno di monitoraggio"
-          : "Confronto diretto prezzi in EUR";
-
-      getFilteredCruises().forEach((c, idx) => {
-        if (!state.compareIds.has(c.id)) return;
-        const snaps = filterByRange(c.snapshots || []).filter(
-          (s) => s.status === "ok" && s.price_eur !== null
-        );
-        if (!snaps.length) return;
-        const base = Number(snaps[0].price_eur);
-        const pts = snaps.map((s) => ({
-          x: s.date,
-          y:
-            state.compareMetric === "pct" && base > 0
-              ? Number((((Number(s.price_eur) - base) / base) * 100).toFixed(2))
-              : Number(s.price_eur),
-        }));
-        const color = PALETTE[idx % PALETTE.length];
-        datasets.push({
-          label: c.name,
-          data: pts,
-          borderColor: color,
-          backgroundColor: color,
-          borderWidth: 2.5,
-          pointRadius: pts.length <= 3 ? 5 : 3,
-          tension: 0.2,
-        });
-      });
     }
 
     if (state.chart) {
@@ -389,13 +298,7 @@
           },
           tooltip: {
             callbacks: {
-              label: (context) => {
-                const v = context.parsed.y;
-                if (state.mode === "compare" && state.compareMetric === "pct") {
-                  return `${context.dataset.label}: ${v > 0 ? "+" : ""}${v}%`;
-                }
-                return `${context.dataset.label}: ${fmtEur(v)}`;
-              },
+              label: (context) => `${context.dataset.label}: ${fmtEur(context.parsed.y)}`,
             },
           },
         },
@@ -411,14 +314,11 @@
             ticks: { color: textColor },
           },
           y: {
-            title: { display: true, text: yLabel, color: textColor },
+            title: { display: true, text: "Prezzo (€ / persona)", color: textColor },
             grid: { color: gridColor },
             ticks: {
               color: textColor,
-              callback: (val) =>
-                state.mode === "compare" && state.compareMetric === "pct"
-                  ? `${val}%`
-                  : `${val} €`,
+              callback: (val) => `${val} €`,
             },
           },
         },
@@ -467,7 +367,6 @@
             <td>${statusBadge}</td>
             <td class="actions-cell">
               <a class="btn btn-sm" href="${escapeHtml(offerHref)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Offerta ↗</a>
-              <button class="btn btn-sm" type="button" data-csv-id="${escapeHtml(c.id)}" onclick="event.stopPropagation()">CSV</button>
             </td>
           </tr>
         `;
@@ -479,14 +378,6 @@
         state.selectedId = row.getAttribute("data-cruise-id");
         els.cruiseSelect.value = state.selectedId;
         renderAll();
-      });
-    });
-
-    els.summaryBody.querySelectorAll("button[data-csv-id]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const id = btn.getAttribute("data-csv-id");
-        const c = state.cruises.find((x) => x.id === id);
-        if (c) downloadCsv([c], `prezzi-${c.id}.csv`);
       });
     });
   }
@@ -518,82 +409,6 @@
       .join("");
   }
 
-  function csvCell(val) {
-    const s = val === null || val === undefined ? "" : String(val);
-    if (s.includes(",") || s.includes('"') || s.includes("\n")) {
-      return `"${s.replaceAll('"', '""')}"`;
-    }
-    return s;
-  }
-
-  function downloadCsv(cruisesList, filename) {
-    const headers = [
-      "date",
-      "cruise_id",
-      "cruise_name",
-      "company",
-      "ship",
-      "departure_date",
-      "departure_port",
-      "duration_nights",
-      "price_eur",
-      "price_interior_eur",
-      "price_exterior_eur",
-      "price_balcony_eur",
-      "price_suite_eur",
-      "package_price_eur",
-      "fare_type",
-      "filling_rate",
-      "available",
-      "status",
-      "source_url",
-      "error",
-    ];
-    const lines = [headers.join(",")];
-    for (const c of cruisesList) {
-      for (const s of c.snapshots || []) {
-        const cp = s.cabin_prices || {};
-        lines.push(
-          [
-            s.date,
-            c.id,
-            c.name,
-            c.company,
-            c.ship,
-            c.departure_date,
-            c.departure_port,
-            c.duration_nights,
-            s.price_eur,
-            cp.interior,
-            cp.exterior,
-            cp.balcony,
-            cp.suite,
-            s.package_price_eur,
-            s.fare_type,
-            s.filling_rate,
-            s.available,
-            s.status,
-            c.url,
-            s.error || "",
-          ]
-            .map(csvCell)
-            .join(",")
-        );
-      }
-    }
-    const blob = new Blob(["\uFEFF" + lines.join("\n")], {
-      type: "text/csv;charset=utf-8;",
-    });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    URL.revokeObjectURL(url);
-  }
-
   function renderAll() {
     renderKPIs();
     renderChart();
@@ -604,41 +419,19 @@
   function bindEvents() {
     els.companyFilter.addEventListener("change", (e) => {
       state.companyFilter = e.target.value;
-      renderSelectAndToggles();
+      renderSelect();
       renderAll();
     });
 
     els.monthFilter.addEventListener("change", (e) => {
       state.monthFilter = e.target.value;
-      renderSelectAndToggles();
+      renderSelect();
       renderAll();
     });
 
     els.cruiseSelect.addEventListener("change", (e) => {
       state.selectedId = e.target.value;
       renderAll();
-    });
-
-    document.querySelectorAll(".seg-btn[data-mode]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".seg-btn[data-mode]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.mode = btn.getAttribute("data-mode");
-        const isCompare = state.mode === "compare";
-        els.compareMetricGroup.style.display = isCompare ? "flex" : "none";
-        els.cabinToggles.classList.toggle("hidden", isCompare);
-        els.compareToggles.classList.toggle("hidden", !isCompare);
-        renderChart();
-      });
-    });
-
-    document.querySelectorAll(".seg-btn[data-metric]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".seg-btn[data-metric]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.compareMetric = btn.getAttribute("data-metric");
-        renderChart();
-      });
     });
 
     document.querySelectorAll(".range-btn").forEach((btn) => {
@@ -656,15 +449,6 @@
         state.visibleSeries[key] = e.target.checked;
         renderChart();
       });
-    });
-
-    els.btnExportSelected.addEventListener("click", () => {
-      const c = getSelectedCruise();
-      if (c) downloadCsv([c], `prezzi-${c.id}.csv`);
-    });
-
-    els.btnExportAll.addEventListener("click", () => {
-      downloadCsv(state.cruises, "prezzi-tutte-crociere.csv");
     });
   }
 
@@ -684,7 +468,6 @@
         return;
       }
       state.selectedId = state.cruises[0].id;
-      state.cruises.slice(0, 6).forEach((c) => state.compareIds.add(c.id));
 
       if (data.updated_at) {
         const dt = new Date(data.updated_at);
@@ -693,7 +476,7 @@
         els.lastUpdated.textContent = "Aggiornato";
       }
 
-      renderSelectAndToggles();
+      renderSelect();
       renderAll();
     } catch (err) {
       els.errorBanner.classList.remove("hidden");
