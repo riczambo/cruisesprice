@@ -56,7 +56,6 @@
     kpiDaysSub: document.getElementById("kpi-days-sub"),
     btnExportSelected: document.getElementById("btn-export-selected"),
     btnExportAll: document.getElementById("btn-export-all"),
-    btnTheme: document.getElementById("btn-theme"),
   };
 
   function fmtEur(val) {
@@ -156,20 +155,6 @@
     );
   }
 
-  function renderTheme() {
-    const saved = localStorage.getItem("cruise-theme") || "light";
-    document.documentElement.setAttribute("data-theme", saved);
-    els.btnTheme.textContent = saved === "dark" ? "☀️" : "🌙";
-  }
-
-  function toggleTheme() {
-    const cur = document.documentElement.getAttribute("data-theme") || "light";
-    const next = cur === "dark" ? "light" : "dark";
-    localStorage.setItem("cruise-theme", next);
-    renderTheme();
-    renderChart();
-  }
-
   function renderSelectAndToggles() {
     const filtered = getFilteredCruises();
     if (filtered.length && !filtered.some((c) => c.id === state.selectedId)) {
@@ -261,9 +246,8 @@
     const ctx = document.getElementById("price-chart");
     if (!ctx) return;
 
-    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-    const gridColor = isDark ? "rgba(148, 163, 184, 0.14)" : "rgba(15, 23, 42, 0.08)";
-    const textColor = isDark ? "#cbd5e1" : "#475569";
+    const gridColor = "rgba(148, 163, 184, 0.14)";
+    const textColor = "#cbd5e1";
 
     const datasets = [];
     let yLabel = "Prezzo (€ / persona)";
@@ -618,8 +602,6 @@
   }
 
   function bindEvents() {
-    els.btnTheme.addEventListener("click", toggleTheme);
-
     els.companyFilter.addEventListener("change", (e) => {
       state.companyFilter = e.target.value;
       renderSelectAndToggles();
@@ -687,7 +669,6 @@
   }
 
   async function init() {
-    renderTheme();
     bindEvents();
     try {
       const resp = await fetch(HISTORY_URL, { cache: "no-store" });

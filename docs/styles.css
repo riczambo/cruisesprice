@@ -1,27 +1,4 @@
 :root {
-  --bg: #f3f6fb;
-  --surface: #ffffff;
-  --surface-alt: #f8fafc;
-  --border: #e2e8f0;
-  --text: #0f172a;
-  --muted: #64748b;
-  --primary: #0369a1;
-  --primary-hover: #0284c7;
-  --success: #059669;
-  --success-bg: #ecfdf5;
-  --danger: #dc2626;
-  --danger-bg: #fef2f2;
-  --warning: #d97706;
-  --warning-bg: #fffbeb;
-  --msc-bg: #dbeafe;
-  --msc-text: #1e40af;
-  --costa-bg: #fef3c7;
-  --costa-text: #92400e;
-  --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --radius: 12px;
-}
-
-[data-theme="dark"] {
   --bg: #0b1120;
   --surface: #111827;
   --surface-alt: #1e293b;
@@ -41,6 +18,7 @@
   --costa-bg: rgba(245, 158, 11, 0.2);
   --costa-text: #fcd34d;
   --shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --radius: 12px;
 }
 
 * {
@@ -166,10 +144,6 @@ body {
 .btn-primary {
   background: var(--primary);
   border-color: var(--primary);
-  color: #ffffff;
-}
-
-[data-theme="dark"] .btn-primary {
   color: #082f49;
 }
 
