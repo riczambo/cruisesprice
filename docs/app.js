@@ -85,18 +85,13 @@
         min: null,
         max: null,
         avg: null,
-        deltaEur: null,
-        deltaPct: null,
       };
     }
     const prices = valid.map((s) => Number(s.price_eur));
-    const first = prices[0];
     const current = prices[prices.length - 1];
     const min = Math.min(...prices);
     const max = Math.max(...prices);
     const avg = prices.reduce((a, b) => a + b, 0) / prices.length;
-    const deltaEur = current - first;
-    const deltaPct = first > 0 ? (deltaEur / first) * 100 : 0;
     return {
       latest: valid[valid.length - 1],
       count: cruise.snapshots.length,
@@ -105,8 +100,6 @@
       min,
       max,
       avg,
-      deltaEur,
-      deltaPct,
     };
   }
 
@@ -335,13 +328,6 @@
         const badgeClass = isMsc ? "badge-msc" : "badge-costa";
         const selectedClass = c.id === state.selectedId ? "selected-row" : "";
 
-        let deltaBadge = '<span class="badge badge-muted">0%</span>';
-        if (st.deltaEur !== null && st.validCount > 1) {
-          const sign = st.deltaEur > 0 ? "+" : "";
-          const cls = st.deltaEur < 0 ? "badge-down" : st.deltaEur > 0 ? "badge-up" : "badge-muted";
-          deltaBadge = `<span class="badge ${cls}">${sign}${st.deltaPct.toFixed(1)}%</span>`;
-        }
-
         const lastStatus = st.latest?.status || "pending";
         const statusBadge =
           lastStatus === "ok"
@@ -363,7 +349,6 @@
             <td>${fmtDate(c.departure_date)}<br><span class="muted">${escapeHtml(c.departure_port || "")}</span></td>
             <td><strong>${fmtEur(st.current)}</strong></td>
             <td>${st.min !== null ? `${fmtEur(st.min)} / ${fmtEur(st.max)}` : "—"}</td>
-            <td>${deltaBadge}</td>
             <td>${statusBadge}</td>
             <td class="actions-cell">
               <a class="btn btn-sm" href="${escapeHtml(offerHref)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Offerta ↗</a>
