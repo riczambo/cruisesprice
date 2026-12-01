@@ -384,7 +384,6 @@
             <td>${fmtEur(cp.exterior)}</td>
             <td>${fmtEur(cp.balcony)}</td>
             <td>${fmtEur(cp.suite)}</td>
-            <td>${fmtEur(s.package_price_eur)}</td>
             <td>${escapeHtml(s.fare_type || "—")}</td>
             <td>${s.filling_rate !== null && s.filling_rate !== undefined ? `${s.filling_rate}%` : "—"}</td>
             <td><span class="badge ${statusCls}" title="${escapeHtml(s.error || "")}">${escapeHtml(s.status)}</span></td>
