@@ -54,8 +54,9 @@ def upsert_snapshot(
     history: dict[str, Any],
     cruise: CruiseConfig,
     snapshot: PriceSnapshot,
+    source_snapshots: dict[str, PriceSnapshot] | None = None,
 ) -> dict[str, Any]:
-    """Insert or update a daily snapshot for a cruise in the history dict."""
+    """Insert or update a daily snapshot (optionally multi-source) for a cruise."""
     cruises_map = history.setdefault("cruises", {})
     entry = cruises_map.get(cruise.id)
     if not isinstance(entry, dict):
@@ -65,6 +66,7 @@ def upsert_snapshot(
             "company": snapshot.company or cruise.company,
             "url": cruise.url,
             "offer_url": cruise.offer_url or cruise.url,
+            "sources": dict(cruise.sources),
             "departure_date": snapshot.departure_date or cruise.departure_date,
             "notes": cruise.notes,
             "enabled": cruise.enabled,
@@ -79,6 +81,8 @@ def upsert_snapshot(
         entry["company"] = snapshot.company or cruise.company
         entry["url"] = cruise.url
         entry["offer_url"] = cruise.offer_url or cruise.url
+        if cruise.sources:
+            entry["sources"] = dict(cruise.sources)
         entry.pop("target_price_eur", None)
         entry["notes"] = cruise.notes
         entry["enabled"] = cruise.enabled
@@ -91,7 +95,7 @@ def upsert_snapshot(
         if snapshot.duration_nights is not None:
             entry["duration_nights"] = snapshot.duration_nights
 
-    snap_record = {
+    snap_record: dict[str, Any] = {
         "date": snapshot.date,
         "timestamp": snapshot.timestamp,
         "price_eur": snapshot.price_eur,
@@ -105,15 +109,41 @@ def upsert_snapshot(
         "error": snapshot.error,
     }
 
+    if source_snapshots:
+        sources_payload: dict[str, Any] = {}
+        for src_key, s in source_snapshots.items():
+            sources_payload[src_key] = {
+                "price_eur": s.price_eur,
+                "cabin_prices": s.cabin_prices.to_dict(),
+                "fare_type": s.fare_type,
+                "filling_rate": s.filling_rate,
+                "available": s.available,
+                "status": s.status,
+                "url": s.source_url,
+                "error": s.error,
+            }
+        snap_record["sources"] = sources_payload
+
     snapshots: list[dict[str, Any]] = entry.setdefault("snapshots", [])
     existing_idx = next(
         (i for i, s in enumerate(snapshots) if s.get("date") == snapshot.date),
         None,
     )
     if existing_idx is not None:
-        existing_status = snapshots[existing_idx].get("status")
-        # Do not overwrite an already-valid daily observation with a transient error
+        existing_rec = snapshots[existing_idx]
+        existing_status = existing_rec.get("status")
+        # Preserve already-valid per-source entries if a later re-run had a transient error
+        if source_snapshots and isinstance(existing_rec.get("sources"), dict):
+            merged_sources = dict(existing_rec["sources"])
+            for src_key, new_src in snap_record["sources"].items():
+                old_src = merged_sources.get(src_key)
+                if new_src.get("status") == "error" and isinstance(old_src, dict) and old_src.get("status") == "ok":
+                    continue
+                merged_sources[src_key] = new_src
+            snap_record["sources"] = merged_sources
         if snapshot.status == "error" and existing_status == "ok":
+            if source_snapshots:
+                existing_rec["sources"] = snap_record["sources"]
             return history
         snapshots[existing_idx] = snap_record
     else:

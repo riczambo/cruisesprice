@@ -1,12 +1,20 @@
 (() => {
   const HISTORY_URL = "./data/history.json";
 
+  const SOURCE_LABELS = {
+    crocierissime: "Crocierissime",
+    ticketcrociere: "Ticketcrociere",
+    costa: "Costa Crociere (Ufficiale)",
+  };
+
   const state = {
     history: null,
     cruises: [],
     companyFilter: "all", // "all" | "costa" | "msc"
     monthFilter: "all", // "all" | "2027-07" | "2027-09"
     selectedId: null,
+    activeSource: "crocierissime", // "crocierissime" | "ticketcrociere"
+    showCostaPlus: true,
     rangeDays: "all", // "all" | "90" | "30" | "7"
     visibleSeries: {
       interior: true,
@@ -24,7 +32,11 @@
     companyFilter: document.getElementById("company-filter"),
     monthFilter: document.getElementById("month-filter"),
     cruiseSelect: document.getElementById("cruise-select"),
+    sourceSelector: document.getElementById("source-selector"),
     cabinToggles: document.getElementById("cabin-toggles"),
+    costaPlusLabel: document.getElementById("costa-plus-label"),
+    costaPlusCb: document.getElementById("costa-plus-cb"),
+    thCostaInterna: document.getElementById("th-costa-interna"),
     chartTitle: document.getElementById("chart-title"),
     chartSubtitle: document.getElementById("chart-subtitle"),
     historyTitle: document.getElementById("history-title"),
@@ -72,14 +84,101 @@
     return snapshots.filter((s) => s.date >= cutoffStr);
   }
 
-  function computeStats(cruise) {
-    const valid = (cruise.snapshots || []).filter(
-      (s) => s.status === "ok" && s.price_eur !== null && s.price_eur !== undefined
-    );
-    if (!valid.length) {
+  function getSnapshotSource(snap, cruise, sourceKey) {
+    if (!snap) return null;
+    if (snap.sources && typeof snap.sources === "object") {
+      return snap.sources[sourceKey] || null;
+    }
+    // Backwards compatibility for snapshots captured before multi-source format
+    const cp = snap.cabin_prices || {};
+    const hasMultiCabins =
+      cp.exterior !== null && cp.exterior !== undefined ||
+      cp.balcony !== null && cp.balcony !== undefined ||
+      cp.suite !== null && cp.suite !== undefined;
+    const isCostaOfficialUrl = String(cruise?.url || "").includes("costacrociere.it");
+
+    if (sourceKey === "costa") {
+      if (isCostaOfficialUrl && !hasMultiCabins) {
+        return {
+          price_eur: snap.price_eur,
+          cabin_prices: snap.cabin_prices,
+          fare_type: snap.fare_type,
+          filling_rate: snap.filling_rate,
+          status: snap.status,
+          error: snap.error,
+        };
+      }
+      return null;
+    }
+    if (sourceKey === "crocierissime") {
+      if (!isCostaOfficialUrl || hasMultiCabins) {
+        return {
+          price_eur: snap.price_eur,
+          cabin_prices: snap.cabin_prices,
+          fare_type: snap.fare_type,
+          filling_rate: snap.filling_rate,
+          status: snap.status,
+          error: snap.error,
+        };
+      }
+      return null;
+    }
+    return null;
+  }
+
+  function hasCostaSource(cruise) {
+    if (!cruise) return false;
+    if (cruise.sources && cruise.sources.costa) return true;
+    return (cruise.snapshots || []).some((s) => getSnapshotSource(s, cruise, "costa") !== null);
+  }
+
+  function hasSourceData(cruise, sourceKey) {
+    if (!cruise) return false;
+    if (cruise.sources && cruise.sources[sourceKey]) return true;
+    return (cruise.snapshots || []).some((s) => {
+      const d = getSnapshotSource(s, cruise, sourceKey);
+      return d && d.status === "ok" && d.price_eur !== null;
+    });
+  }
+
+  function resolveSnapshotEntry(snap, cruise, preferredSource) {
+    const direct = getSnapshotSource(snap, cruise, preferredSource);
+    if (direct && direct.status === "ok" && direct.price_eur !== null) {
+      return direct;
+    }
+    const other = preferredSource === "crocierissime" ? "ticketcrociere" : "crocierissime";
+    const alt = getSnapshotSource(snap, cruise, other);
+    if (alt && alt.status === "ok" && alt.price_eur !== null) {
+      return alt;
+    }
+    const costa = getSnapshotSource(snap, cruise, "costa");
+    if (costa && costa.status === "ok" && costa.price_eur !== null) {
+      return costa;
+    }
+    return direct || snap;
+  }
+
+  function computeStats(cruise, sourceKey = state.activeSource) {
+    const snaps = cruise.snapshots || [];
+    const validEntries = snaps
+      .map((s) => ({
+        date: s.date,
+        data: getSnapshotSource(s, cruise, sourceKey),
+      }))
+      .filter((x) => x.data && x.data.status === "ok" && x.data.price_eur !== null && x.data.price_eur !== undefined);
+
+    // Fallback to any available source if requested source has no observations yet
+    const entries = validEntries.length
+      ? validEntries
+      : snaps
+          .map((s) => ({ date: s.date, data: resolveSnapshotEntry(s, cruise, sourceKey) }))
+          .filter((x) => x.data && x.data.status === "ok" && x.data.price_eur !== null && x.data.price_eur !== undefined);
+
+    if (!entries.length) {
+      const last = snaps[snaps.length - 1] || null;
       return {
-        latest: (cruise.snapshots || [])[cruise.snapshots.length - 1] || null,
-        count: (cruise.snapshots || []).length,
+        latest: last,
+        count: snaps.length,
         validCount: 0,
         current: null,
         min: null,
@@ -87,19 +186,16 @@
         avg: null,
       };
     }
-    const prices = valid.map((s) => Number(s.price_eur));
-    const current = prices[prices.length - 1];
-    const min = Math.min(...prices);
-    const max = Math.max(...prices);
-    const avg = prices.reduce((a, b) => a + b, 0) / prices.length;
+
+    const prices = entries.map((x) => Number(x.data.price_eur));
     return {
-      latest: valid[valid.length - 1],
-      count: cruise.snapshots.length,
-      validCount: valid.length,
-      current,
-      min,
-      max,
-      avg,
+      latest: entries[entries.length - 1].data,
+      count: snaps.length,
+      validCount: entries.length,
+      current: prices[prices.length - 1],
+      min: Math.min(...prices),
+      max: Math.max(...prices),
+      avg: prices.reduce((a, b) => a + b, 0) / prices.length,
     };
   }
 
@@ -145,10 +241,44 @@
     }
   }
 
+  function updateSourceControls() {
+    const cruise = getSelectedCruise();
+    const hasCroci = hasSourceData(cruise, "crocierissime");
+    const hasTicke = hasSourceData(cruise, "ticketcrociere");
+    const hasCosta = hasCostaSource(cruise);
+
+    if (state.activeSource === "ticketcrociere" && !hasTicke && hasCroci) {
+      state.activeSource = "crocierissime";
+    } else if (state.activeSource === "crocierissime" && !hasCroci && hasTicke) {
+      state.activeSource = "ticketcrociere";
+    }
+
+    els.sourceSelector.querySelectorAll("button[data-source]").forEach((btn) => {
+      const src = btn.getAttribute("data-source");
+      const avail = src === "crocierissime" ? hasCroci : hasTicke;
+      btn.disabled = !avail;
+      btn.classList.toggle("active", src === state.activeSource);
+    });
+
+    const isTicket = state.activeSource === "ticketcrociere";
+    els.cabinToggles.querySelectorAll("input[data-series]").forEach((cb) => {
+      const key = cb.getAttribute("data-series");
+      const label = cb.closest("label");
+      if (isTicket && key !== "interior") {
+        label.classList.add("hidden");
+      } else {
+        label.classList.remove("hidden");
+      }
+    });
+
+    els.costaPlusLabel.classList.toggle("hidden", !hasCosta);
+    els.costaPlusCb.checked = state.showCostaPlus;
+  }
+
   function renderKPIs() {
     const cruise = getSelectedCruise();
     if (!cruise) return;
-    const st = computeStats(cruise);
+    const st = computeStats(cruise, state.activeSource);
 
     els.kpiCurrent.textContent = fmtEur(st.current);
     const metaParts = [
@@ -164,14 +294,11 @@
       st.avg !== null ? `Media storica: ${fmtEur(Math.round(st.avg))}` : "Nessun dato valido";
 
     els.kpiDays.textContent = `${st.count} ${st.count === 1 ? "giorno" : "giorni"}`;
-    let hostLabel = "";
-    try {
-      hostLabel = new URL(cruise.url).hostname.replace(/^www\./, "");
-    } catch {
-      hostLabel = "";
-    }
-    els.kpiDaysSub.textContent = hostLabel
-      ? `Fonte prezzi: ${hostLabel}`
+    const activeSources = ["crocierissime", "ticketcrociere", "costa"]
+      .filter((k) => hasSourceData(cruise, k))
+      .map((k) => SOURCE_LABELS[k].split(" ")[0]);
+    els.kpiDaysSub.textContent = activeSources.length
+      ? `Fonti attive: ${activeSources.join(" · ")}`
       : `${st.validCount} rilevamenti validi`;
 
     if (st.count <= 1) {
@@ -195,79 +322,115 @@
 
     els.chartTitle.textContent = `Andamento Prezzi — ${cruise.name}`;
     els.chartSubtitle.textContent = [
-      cruise.company,
+      SOURCE_LABELS[state.activeSource] || state.activeSource,
       cruise.ship,
       cruise.departure_date ? `Partenza ${fmtDate(cruise.departure_date)}` : null,
     ]
       .filter(Boolean)
       .join(" • ");
 
-    const snaps = filterByRange(cruise.snapshots || []).filter((s) => s.status === "ok");
+    const snaps = filterByRange(cruise.snapshots || []);
     const datasets = [];
 
-    const seriesDefs = [
-      {
-        key: "interior",
-        label: "Interna",
-        color: "#059669",
-        extract: (s) => s.cabin_prices?.interior,
-        width: 2.5,
-      },
-      {
-        key: "exterior",
-        label: "Esterna",
-        color: "#d97706",
-        extract: (s) => s.cabin_prices?.exterior,
-        width: 2,
-      },
-      {
-        key: "balcony",
-        label: "Balcone",
-        color: "#7c3aed",
-        extract: (s) => s.cabin_prices?.balcony,
-        width: 2,
-      },
-      {
-        key: "suite",
-        label: "Suite",
-        color: "#e11d48",
-        extract: (s) => s.cabin_prices?.suite,
-        width: 2,
-      },
-    ];
+    if (state.activeSource === "ticketcrociere") {
+      if (state.visibleSeries.interior) {
+        const pts = snaps
+          .map((s) => {
+            const d = getSnapshotSource(s, cruise, "ticketcrociere");
+            return d && d.status === "ok" && d.price_eur !== null
+              ? { x: s.date, y: d.price_eur }
+              : null;
+          })
+          .filter(Boolean);
+        if (pts.length) {
+          datasets.push({
+            label: "Ticketcrociere (da)",
+            data: pts,
+            borderColor: "#38bdf8",
+            backgroundColor: "#38bdf8",
+            borderWidth: 2.5,
+            pointRadius: pts.length <= 3 ? 5 : 3,
+            pointHoverRadius: 6,
+            tension: 0.2,
+          });
+        }
+      }
+    } else {
+      const seriesDefs = [
+        {
+          key: "interior",
+          label: "Interna (Crocierissime)",
+          color: "#059669",
+          extract: (d) => d.cabin_prices?.interior ?? d.price_eur,
+          width: 2.5,
+        },
+        {
+          key: "exterior",
+          label: "Esterna",
+          color: "#d97706",
+          extract: (d) => d.cabin_prices?.exterior,
+          width: 2,
+        },
+        {
+          key: "balcony",
+          label: "Balcone",
+          color: "#7c3aed",
+          extract: (d) => d.cabin_prices?.balcony,
+          width: 2,
+        },
+        {
+          key: "suite",
+          label: "Suite",
+          color: "#e11d48",
+          extract: (d) => d.cabin_prices?.suite,
+          width: 2,
+        },
+      ];
 
-    for (const def of seriesDefs) {
-      if (!state.visibleSeries[def.key]) continue;
-      const pts = snaps
-        .map((s) => ({ x: s.date, y: def.extract(s) }))
-        .filter((p) => p.y !== null && p.y !== undefined);
-      if (!pts.length) continue;
-      datasets.push({
-        label: def.label,
-        data: pts,
-        borderColor: def.color,
-        backgroundColor: def.color,
-        borderWidth: def.width,
-        pointRadius: pts.length <= 3 ? 5 : 3,
-        pointHoverRadius: 6,
-        tension: 0.2,
-        spanGaps: true,
-      });
+      for (const def of seriesDefs) {
+        if (!state.visibleSeries[def.key]) continue;
+        const pts = snaps
+          .map((s) => {
+            const d = getSnapshotSource(s, cruise, "crocierissime");
+            if (!d || d.status !== "ok") return null;
+            const y = def.extract(d);
+            return y !== null && y !== undefined ? { x: s.date, y } : null;
+          })
+          .filter(Boolean);
+        if (!pts.length) continue;
+        datasets.push({
+          label: def.label,
+          data: pts,
+          borderColor: def.color,
+          backgroundColor: def.color,
+          borderWidth: def.width,
+          pointRadius: pts.length <= 3 ? 5 : 3,
+          pointHoverRadius: 6,
+          tension: 0.2,
+          spanGaps: true,
+        });
+      }
     }
 
-    // Fallback se una crociera ha solo price_eur senza dettaglio cabine
-    if (!datasets.length) {
-      const fallbackPts = snaps
-        .map((s) => ({ x: s.date, y: s.price_eur }))
-        .filter((p) => p.y !== null && p.y !== undefined);
-      if (fallbackPts.length) {
+    // Plus: Interna ufficiale dal sito Costa Crociere
+    if (state.showCostaPlus && hasCostaSource(cruise)) {
+      const costaPts = snaps
+        .map((s) => {
+          const d = getSnapshotSource(s, cruise, "costa");
+          if (!d || d.status !== "ok") return null;
+          const y = d.cabin_prices?.interior ?? d.price_eur;
+          return y !== null && y !== undefined ? { x: s.date, y } : null;
+        })
+        .filter(Boolean);
+      if (costaPts.length) {
         datasets.push({
-          label: "Prezzo (Solo Crociera)",
-          data: fallbackPts,
-          borderColor: "#38bdf8",
-          backgroundColor: "#38bdf8",
+          label: "Interna Costa (Sito Ufficiale)",
+          data: costaPts,
+          borderColor: "#fbbf24",
+          backgroundColor: "#fbbf24",
+          borderDash: [6, 4],
           borderWidth: 2.5,
-          pointRadius: fallbackPts.length <= 3 ? 5 : 3,
+          pointRadius: costaPts.length <= 3 ? 5 : 3,
           pointHoverRadius: 6,
           tension: 0.2,
         });
@@ -323,7 +486,7 @@
     const filtered = getFilteredCruises();
     els.summaryBody.innerHTML = filtered
       .map((c) => {
-        const st = computeStats(c);
+        const st = computeStats(c, state.activeSource);
         const isMsc = c.company.toLowerCase().includes("msc");
         const badgeClass = isMsc ? "badge-msc" : "badge-costa";
         const selectedClass = c.id === state.selectedId ? "selected-row" : "";
@@ -370,23 +533,36 @@
   function renderHistoryTable() {
     const cruise = getSelectedCruise();
     if (!cruise) return;
-    els.historyTitle.textContent = `Storico giornaliero — ${cruise.name}`;
+    const showCostaCol = hasCostaSource(cruise);
+    els.thCostaInterna.classList.toggle("hidden", !showCostaCol);
+    els.historyTitle.textContent = `Storico giornaliero — ${cruise.name} (${SOURCE_LABELS[state.activeSource]})`;
 
     const rows = [...(cruise.snapshots || [])].reverse();
     els.historyBody.innerHTML = rows
       .map((s) => {
-        const cp = s.cabin_prices || {};
-        const statusCls = s.status === "ok" ? "badge-ok" : "badge-warn";
+        const srcData = getSnapshotSource(s, cruise, state.activeSource);
+        const cp = srcData?.cabin_prices || {};
+        const costaData = getSnapshotSource(s, cruise, "costa");
+        const costaPrice = costaData?.status === "ok"
+          ? (costaData.cabin_prices?.interior ?? costaData.price_eur)
+          : null;
+        const statusVal = srcData?.status || "—";
+        const statusCls = statusVal === "ok" ? "badge-ok" : "badge-warn";
+        const interiorDisplay = srcData?.status === "ok"
+          ? (cp.interior ?? srcData.price_eur)
+          : null;
+
         return `
           <tr>
             <td><strong>${fmtDate(s.date)}</strong></td>
-            <td>${fmtEur(cp.interior)}</td>
+            <td>${fmtEur(interiorDisplay)}</td>
             <td>${fmtEur(cp.exterior)}</td>
             <td>${fmtEur(cp.balcony)}</td>
             <td>${fmtEur(cp.suite)}</td>
-            <td>${escapeHtml(s.fare_type || "—")}</td>
-            <td>${s.filling_rate !== null && s.filling_rate !== undefined ? `${s.filling_rate}%` : "—"}</td>
-            <td><span class="badge ${statusCls}" title="${escapeHtml(s.error || "")}">${escapeHtml(s.status)}</span></td>
+            ${showCostaCol ? `<td><strong>${fmtEur(costaPrice)}</strong></td>` : ""}
+            <td>${escapeHtml(srcData?.fare_type || "—")}</td>
+            <td>${srcData?.filling_rate !== null && srcData?.filling_rate !== undefined ? `${srcData.filling_rate}%` : "—"}</td>
+            <td><span class="badge ${statusCls}" title="${escapeHtml(srcData?.error || "")}">${escapeHtml(statusVal)}</span></td>
           </tr>
         `;
       })
@@ -394,6 +570,7 @@
   }
 
   function renderAll() {
+    updateSourceControls();
     renderKPIs();
     renderChart();
     renderSummaryTable();
@@ -416,6 +593,19 @@
     els.cruiseSelect.addEventListener("change", (e) => {
       state.selectedId = e.target.value;
       renderAll();
+    });
+
+    els.sourceSelector.querySelectorAll("button[data-source]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.disabled) return;
+        state.activeSource = btn.getAttribute("data-source");
+        renderAll();
+      });
+    });
+
+    els.costaPlusCb.addEventListener("change", (e) => {
+      state.showCostaPlus = e.target.checked;
+      renderChart();
     });
 
     document.querySelectorAll(".range-btn").forEach((btn) => {

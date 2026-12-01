@@ -11,6 +11,7 @@ from .base import BaseAdapter
 from .costacrociere import CostaCrociereAdapter
 from .crocierissime import CrocierissimeAdapter
 from .generic import GenericHtmlAdapter
+from .ticketcrociere import TicketcrociereAdapter
 
 
 def select_adapter(
@@ -25,6 +26,8 @@ def select_adapter(
             kind = "costacrociere"
         elif "crocierissime.it" in host:
             kind = "crocierissime"
+        elif "ticketcrociere.it" in host:
+            kind = "ticketcrociere"
         else:
             kind = "generic"
 
@@ -32,6 +35,8 @@ def select_adapter(
         return CostaCrociereAdapter(session=session)
     if kind == "crocierissime":
         return CrocierissimeAdapter(session=session)
+    if kind == "ticketcrociere":
+        return TicketcrociereAdapter(session=session)
     if kind in ("generic", "html", "msccrociere"):
         return GenericHtmlAdapter(session=session)
 

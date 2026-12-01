@@ -17,6 +17,7 @@ class CruiseConfig:
     adapter: str = "auto"
     departure_date: str | None = None
     offer_url: str | None = None
+    sources: dict[str, str] = field(default_factory=dict)
     price_selector: str | None = None
     notes: str = ""
     enabled: bool = True

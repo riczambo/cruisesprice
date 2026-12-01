@@ -90,11 +90,18 @@
           <h2 id="chart-title">Andamento Prezzi</h2>
           <p id="chart-subtitle" class="muted">Storico giornaliero in EUR per persona</p>
         </div>
-        <div id="cabin-toggles" class="cabin-toggles">
-          <label class="chip-toggle"><input type="checkbox" data-series="interior" checked /> Interna</label>
-          <label class="chip-toggle"><input type="checkbox" data-series="exterior" checked /> Esterna</label>
-          <label class="chip-toggle"><input type="checkbox" data-series="balcony" checked /> Balcone</label>
-          <label class="chip-toggle"><input type="checkbox" data-series="suite" /> Suite</label>
+        <div class="chart-controls">
+          <div class="segmented" id="source-selector" role="group" aria-label="Fonte prezzi">
+            <button type="button" class="seg-btn active" data-source="crocierissime">Crocierissime</button>
+            <button type="button" class="seg-btn" data-source="ticketcrociere">Ticketcrociere</button>
+          </div>
+          <div id="cabin-toggles" class="cabin-toggles">
+            <label class="chip-toggle"><input type="checkbox" data-series="interior" checked /> Interna</label>
+            <label class="chip-toggle"><input type="checkbox" data-series="exterior" checked /> Esterna</label>
+            <label class="chip-toggle"><input type="checkbox" data-series="balcony" checked /> Balcone</label>
+            <label class="chip-toggle"><input type="checkbox" data-series="suite" /> Suite</label>
+            <label id="costa-plus-label" class="chip-toggle chip-costa"><input type="checkbox" id="costa-plus-cb" checked /> + Interna Costa</label>
+          </div>
         </div>
       </div>
       <div class="chart-wrapper">
@@ -145,6 +152,7 @@
               <th>Esterna</th>
               <th>Balcone</th>
               <th>Suite</th>
+              <th id="th-costa-interna">Interna Costa</th>
               <th>Tariffa</th>
               <th>Riempimento</th>
               <th>Stato</th>

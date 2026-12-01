@@ -38,6 +38,13 @@ def load_cruises_config(path: Path | str = DEFAULT_CONFIG_PATH) -> list[CruiseCo
             raise ValueError(f"ID crociera duplicato in configurazione: '{cid}'.")
         seen_ids.add(cid)
 
+        raw_sources = item.get("sources")
+        sources: dict[str, str] = {}
+        if isinstance(raw_sources, dict):
+            for sk, sv in raw_sources.items():
+                if sv:
+                    sources[str(sk).strip().lower()] = str(sv).strip()
+
         cruises.append(
             CruiseConfig(
                 id=cid,
@@ -55,6 +62,7 @@ def load_cruises_config(path: Path | str = DEFAULT_CONFIG_PATH) -> list[CruiseCo
                     if item.get("offer_url")
                     else None
                 ),
+                sources=sources,
                 price_selector=(
                     str(item["price_selector"]).strip()
                     if item.get("price_selector")

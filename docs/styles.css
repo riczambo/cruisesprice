@@ -261,6 +261,19 @@ select {
   gap: 8px;
 }
 
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.chip-costa {
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fcd34d;
+}
+
 .chip-toggle {
   display: inline-flex;
   align-items: center;

@@ -7,7 +7,12 @@
       "url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
       "departure_date": "2027-07-15",
       "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-smeralda/luglio",
+        "costa": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html"
+      }
     },
     {
       "id": "costa-toscana-luglio-2027",
@@ -16,7 +21,12 @@
       "url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
       "departure_date": "2027-07-16",
       "notes": "Prezzo e link diretto dal sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-toscana/luglio",
+        "costa": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html"
+      }
     },
     {
       "id": "msc-armonia-luglio-2027",
@@ -25,7 +35,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
       "departure_date": "2027-07-18",
       "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-armonia/luglio"
+      }
     },
     {
       "id": "msc-divina-luglio-2027",
@@ -34,7 +48,10 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
       "departure_date": "2027-07-23",
       "notes": "Fonte prezzi crocierissime.it (msccrociere.it blocca richieste automatiche con HTTP 401)",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646"
+      }
     },
     {
       "id": "costa-deliziosa-luglio-2027",
@@ -43,7 +60,12 @@
       "url": "https://www.costacrociere.it/cruises/PMA07A3Y/DE07270717.html",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Marghera - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-deliziosa-adriatico-12241063",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-deliziosa/luglio",
+        "costa": "https://www.costacrociere.it/cruises/PMA07A3Y/DE07270717.html"
+      }
     },
     {
       "id": "costa-diadema-luglio-2027",
@@ -52,7 +74,12 @@
       "url": "https://www.costacrociere.it/cruises/CPH07A3T/DI07270710.html",
       "departure_date": "2027-07-10",
       "notes": "Partenza da Copenhagen - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-diadema-europa-del-nord-5951623",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-diadema/luglio",
+        "costa": "https://www.costacrociere.it/cruises/CPH07A3T/DI07270710.html"
+      }
     },
     {
       "id": "costa-fascinosa-luglio-2027",
@@ -61,7 +88,12 @@
       "url": "https://www.costacrociere.it/cruises/SVN07AAK/FS07270718.html",
       "departure_date": "2027-07-18",
       "notes": "Partenza da Savona - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-fascinosa-mediterraneo-12113288",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-fascinosa/luglio",
+        "costa": "https://www.costacrociere.it/cruises/SVN07AAK/FS07270718.html"
+      }
     },
     {
       "id": "costa-favolosa-luglio-2027",
@@ -70,7 +102,12 @@
       "url": "https://www.costacrociere.it/cruises/HAM09A0G/FA09270712.html",
       "departure_date": "2027-07-12",
       "notes": "Partenza da Amburgo - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-favolosa-fiordi-scandinavia-11736485",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-favolosa/luglio",
+        "costa": "https://www.costacrociere.it/cruises/HAM09A0G/FA09270712.html"
+      }
     },
     {
       "id": "costa-pacifica-luglio-2027",
@@ -79,7 +116,12 @@
       "url": "https://www.costacrociere.it/cruises/ATH07A2I/PA07270716.html",
       "departure_date": "2027-07-16",
       "notes": "Partenza da Pireo - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-pacifica-isole-greche-12213946",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-pacifica/luglio",
+        "costa": "https://www.costacrociere.it/cruises/ATH07A2I/PA07270716.html"
+      }
     },
     {
       "id": "costa-serena-luglio-2027",
@@ -88,7 +130,11 @@
       "url": "https://www.costacrociere.it/cruises/CTA07A1H/SE07270710.html",
       "departure_date": "2027-07-10",
       "notes": "Partenza da Catania - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-serena/luglio",
+        "costa": "https://www.costacrociere.it/cruises/CTA07A1H/SE07270710.html"
+      }
     },
     {
       "id": "costa-deliziosa-settembre-2027",
@@ -97,7 +143,12 @@
       "url": "https://www.costacrociere.it/cruises/PMA07A39/DE07270918.html",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Marghera - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-deliziosa-isole-greche-11402969",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-deliziosa/settembre",
+        "costa": "https://www.costacrociere.it/cruises/PMA07A39/DE07270918.html"
+      }
     },
     {
       "id": "costa-diadema-settembre-2027",
@@ -106,7 +157,12 @@
       "url": "https://www.costacrociere.it/cruises/SVN10A2H/DI10270922.html",
       "departure_date": "2027-09-22",
       "notes": "Partenza da Savona - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-diadema-mediterraneo-12136609",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-diadema/settembre",
+        "costa": "https://www.costacrociere.it/cruises/SVN10A2H/DI10270922.html"
+      }
     },
     {
       "id": "costa-fascinosa-settembre-2027",
@@ -115,7 +171,11 @@
       "url": "https://www.costacrociere.it/cruises/CIV07ABU/FS07270921.html",
       "departure_date": "2027-09-21",
       "notes": "Partenza da Civitavecchia - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-fascinosa-mediterraneo-12112861",
+        "costa": "https://www.costacrociere.it/cruises/CIV07ABU/FS07270921.html"
+      }
     },
     {
       "id": "costa-favolosa-settembre-2027",
@@ -124,7 +184,12 @@
       "url": "https://www.costacrociere.it/cruises/HAM07A0L/FA07270912.html",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Amburgo - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-favolosa-europa-del-nord-12701553",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-favolosa/settembre",
+        "costa": "https://www.costacrociere.it/cruises/HAM07A0L/FA07270912.html"
+      }
     },
     {
       "id": "costa-pacifica-settembre-2027",
@@ -133,7 +198,12 @@
       "url": "https://www.costacrociere.it/cruises/ATH07A39/PA07270924.html",
       "departure_date": "2027-09-24",
       "notes": "Partenza da Pireo - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-pacifica-isole-greche-13159766",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-pacifica/settembre",
+        "costa": "https://www.costacrociere.it/cruises/ATH07A39/PA07270924.html"
+      }
     },
     {
       "id": "costa-serena-settembre-2027",
@@ -142,7 +212,10 @@
       "url": "https://www.costacrociere.it/cruises/CTA06A0C/SE06270915.html",
       "departure_date": "2027-09-15",
       "notes": "Partenza da Catania - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "costa": "https://www.costacrociere.it/cruises/CTA06A0C/SE06270915.html"
+      }
     },
     {
       "id": "costa-smeralda-settembre-2027",
@@ -151,7 +224,12 @@
       "url": "https://www.costacrociere.it/cruises/CIV07AD5/SM07270909.html",
       "departure_date": "2027-09-09",
       "notes": "Partenza da Civitavecchia - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-smeralda/settembre",
+        "costa": "https://www.costacrociere.it/cruises/CIV07AD5/SM07270909.html"
+      }
     },
     {
       "id": "costa-toscana-settembre-2027",
@@ -160,7 +238,12 @@
       "url": "https://www.costacrociere.it/cruises/CIV07AAI/TO07270917.html",
       "departure_date": "2027-09-17",
       "notes": "Partenza da Civitavecchia - sito ufficiale costacrociere.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/costa-crociere/na/costa-toscana/settembre",
+        "costa": "https://www.costacrociere.it/cruises/CIV07AAI/TO07270917.html"
+      }
     },
     {
       "id": "msc-armonia-settembre-2027",
@@ -169,7 +252,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-11354942",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Venezia - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-11354942",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-armonia/settembre"
+      }
     },
     {
       "id": "msc-bellissima-settembre-2027",
@@ -178,7 +265,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-bellissima-yang-tse-13039526",
       "departure_date": "2027-09-30",
       "notes": "Partenza da Shanghai - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-bellissima-yang-tse-13039526",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-bellissima/settembre"
+      }
     },
     {
       "id": "msc-divina-settembre-2027",
@@ -187,7 +278,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
       "departure_date": "2027-09-17",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-divina/settembre"
+      }
     },
     {
       "id": "msc-euribia-luglio-2027",
@@ -196,7 +291,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
       "departure_date": "2027-07-18",
       "notes": "Partenza da Copenhagen - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-euribia/luglio"
+      }
     },
     {
       "id": "msc-euribia-settembre-2027",
@@ -205,7 +304,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Copenhagen - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-euribia/settembre"
+      }
     },
     {
       "id": "msc-fantasia-luglio-2027",
@@ -214,7 +317,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
       "departure_date": "2027-07-12",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-fantasia/luglio"
+      }
     },
     {
       "id": "msc-fantasia-settembre-2027",
@@ -223,7 +330,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
       "departure_date": "2027-09-13",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-fantasia/settembre"
+      }
     },
     {
       "id": "msc-grandiosa-luglio-2027",
@@ -232,7 +343,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8107369",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Port Canaveral (Orlando) - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8107369",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-grandiosa/luglio"
+      }
     },
     {
       "id": "msc-grandiosa-settembre-2027",
@@ -241,7 +356,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8835660",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Port Canaveral (Orlando) - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8835660",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-grandiosa/settembre"
+      }
     },
     {
       "id": "msc-lirica-luglio-2027",
@@ -250,7 +369,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Venezia - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-lirica/luglio"
+      }
     },
     {
       "id": "msc-lirica-settembre-2027",
@@ -259,7 +382,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Venezia - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-lirica/settembre"
+      }
     },
     {
       "id": "msc-magnifica-luglio-2027",
@@ -268,7 +395,10 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-13043679",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Copenhagen - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-13043679"
+      }
     },
     {
       "id": "msc-magnifica-settembre-2027",
@@ -277,7 +407,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-12635031",
       "departure_date": "2027-09-11",
       "notes": "Partenza da Copenhagen - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-12635031",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-magnifica/settembre"
+      }
     },
     {
       "id": "msc-meraviglia-luglio-2027",
@@ -286,7 +420,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-atlantico-11417117",
       "departure_date": "2027-07-04",
       "notes": "Partenza da Southampton - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-atlantico-11417117",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-meraviglia/luglio"
+      }
     },
     {
       "id": "msc-meraviglia-settembre-2027",
@@ -295,7 +433,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-europa-del-nord-11767307",
       "departure_date": "2027-09-25",
       "notes": "Partenza da Southampton - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-europa-del-nord-11767307",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-meraviglia/settembre"
+      }
     },
     {
       "id": "msc-musica-luglio-2027",
@@ -304,7 +446,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
       "departure_date": "2027-07-18",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/30/UXK8"
+      }
     },
     {
       "id": "msc-musica-settembre-2027",
@@ -313,7 +459,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-musica/settembre"
+      }
     },
     {
       "id": "msc-opera-luglio-2027",
@@ -322,7 +472,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10789485",
       "departure_date": "2027-07-16",
       "notes": "Partenza da Fort de France - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10789485",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-opera/luglio"
+      }
     },
     {
       "id": "msc-opera-settembre-2027",
@@ -331,7 +485,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10256072",
       "departure_date": "2027-09-13",
       "notes": "Partenza da La Romana - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10256072",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-opera/settembre"
+      }
     },
     {
       "id": "msc-orchestra-luglio-2027",
@@ -340,7 +498,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11606512",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Bari - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11606512",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-orchestra/luglio"
+      }
     },
     {
       "id": "msc-orchestra-settembre-2027",
@@ -349,7 +511,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11986344",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Bari - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11986344",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-orchestra/settembre"
+      }
     },
     {
       "id": "msc-poesia-luglio-2027",
@@ -358,7 +524,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
       "departure_date": "2027-07-12",
       "notes": "Partenza da Seattle - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-poesia/luglio"
+      }
     },
     {
       "id": "msc-poesia-settembre-2027",
@@ -367,7 +537,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
       "departure_date": "2027-09-13",
       "notes": "Partenza da Seattle - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-poesia/settembre"
+      }
     },
     {
       "id": "msc-seascape-luglio-2027",
@@ -376,7 +550,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
       "departure_date": "2027-07-18",
       "notes": "Partenza da Galveston - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-seascape/luglio"
+      }
     },
     {
       "id": "msc-seascape-settembre-2027",
@@ -385,7 +563,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Galveston - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-seascape/settembre"
+      }
     },
     {
       "id": "msc-seaside-luglio-2027",
@@ -394,7 +576,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaside-caraibi-11570324",
       "departure_date": "2027-07-12",
       "notes": "Partenza da Miami - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaside-caraibi-11570324",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-seaside/luglio"
+      }
     },
     {
       "id": "msc-seaview-luglio-2027",
@@ -403,7 +589,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
       "departure_date": "2027-07-13",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/452/UXL5"
+      }
     },
     {
       "id": "msc-seaview-settembre-2027",
@@ -412,7 +602,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
       "departure_date": "2027-09-14",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/452/UXL5"
+      }
     },
     {
       "id": "msc-sinfonia-luglio-2027",
@@ -421,7 +615,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-sinfonia/luglio"
+      }
     },
     {
       "id": "msc-sinfonia-settembre-2027",
@@ -430,7 +628,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
       "departure_date": "2027-09-15",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-sinfonia/settembre"
+      }
     },
     {
       "id": "msc-splendida-luglio-2027",
@@ -439,7 +641,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
       "departure_date": "2027-07-11",
       "notes": "Partenza da Bari - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-splendida/luglio"
+      }
     },
     {
       "id": "msc-splendida-settembre-2027",
@@ -448,7 +654,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Bari - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-splendida/settembre"
+      }
     },
     {
       "id": "msc-virtuosa-luglio-2027",
@@ -457,7 +667,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Napoli - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/510/UY5W"
+      }
     },
     {
       "id": "msc-virtuosa-settembre-2027",
@@ -466,7 +680,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Napoli - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/510/UY5W"
+      }
     },
     {
       "id": "msc-world-america-luglio-2027",
@@ -475,7 +693,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-8100505",
       "departure_date": "2027-07-17",
       "notes": "Partenza da Miami - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-8100505",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-world-america/luglio"
+      }
     },
     {
       "id": "msc-world-america-settembre-2027",
@@ -484,7 +706,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-6585996",
       "departure_date": "2027-09-18",
       "notes": "Partenza da Miami - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-6585996",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-world-america/settembre"
+      }
     },
     {
       "id": "msc-world-asia-luglio-2027",
@@ -493,7 +719,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
       "departure_date": "2027-07-18",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/746/UWXL"
+      }
     },
     {
       "id": "msc-world-asia-settembre-2027",
@@ -502,7 +732,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
       "departure_date": "2027-09-12",
       "notes": "Partenza da Genova - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-world-asia/settembre"
+      }
     },
     {
       "id": "msc-world-europa-luglio-2027",
@@ -511,7 +745,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
       "departure_date": "2027-07-14",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/na/msc-world-europa/luglio"
+      }
     },
     {
       "id": "msc-world-europa-settembre-2027",
@@ -520,7 +758,11 @@
       "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
       "departure_date": "2027-09-15",
       "notes": "Partenza da Civitavecchia - Roma - fonte crocierissime.it",
-      "enabled": true
+      "enabled": true,
+      "sources": {
+        "crocierissime": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
+        "ticketcrociere": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/551/UXJ2"
+      }
     }
   ]
 }
