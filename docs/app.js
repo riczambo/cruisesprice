@@ -15,6 +15,8 @@
   const state = {
     history: null,
     cruises: [],
+    companyFilter: "all", // "all" | "costa" | "msc"
+    monthFilter: "all", // "all" | "2027-07" | "2027-09"
     selectedId: null,
     mode: "single", // "single" | "compare"
     compareMetric: "eur", // "eur" | "pct"
@@ -33,6 +35,8 @@
     lastUpdated: document.getElementById("last-updated"),
     errorBanner: document.getElementById("error-banner"),
     infoBanner: document.getElementById("info-banner"),
+    companyFilter: document.getElementById("company-filter"),
+    monthFilter: document.getElementById("month-filter"),
     cruiseSelect: document.getElementById("cruise-select"),
     compareMetricGroup: document.getElementById("compare-metric-group"),
     cabinToggles: document.getElementById("cabin-toggles"),
@@ -127,8 +131,29 @@
     };
   }
 
+  function getFilteredCruises() {
+    return state.cruises.filter((c) => {
+      if (state.companyFilter !== "all") {
+        const comp = (c.company || "").toLowerCase();
+        if (!comp.includes(state.companyFilter)) return false;
+      }
+      if (state.monthFilter !== "all") {
+        const dep = String(c.departure_date || "");
+        if (!dep.startsWith(state.monthFilter)) return false;
+      }
+      return true;
+    });
+  }
+
   function getSelectedCruise() {
-    return state.cruises.find((c) => c.id === state.selectedId) || state.cruises[0] || null;
+    const filtered = getFilteredCruises();
+    return (
+      filtered.find((c) => c.id === state.selectedId) ||
+      filtered[0] ||
+      state.cruises.find((c) => c.id === state.selectedId) ||
+      state.cruises[0] ||
+      null
+    );
   }
 
   function renderTheme() {
@@ -146,7 +171,12 @@
   }
 
   function renderSelectAndToggles() {
-    els.cruiseSelect.innerHTML = state.cruises
+    const filtered = getFilteredCruises();
+    if (filtered.length && !filtered.some((c) => c.id === state.selectedId)) {
+      state.selectedId = filtered[0].id;
+    }
+
+    els.cruiseSelect.innerHTML = filtered
       .map(
         (c) =>
           `<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)} (${escapeHtml(c.company)})</option>`
@@ -156,7 +186,7 @@
       els.cruiseSelect.value = state.selectedId;
     }
 
-    els.compareToggles.innerHTML = state.cruises
+    els.compareToggles.innerHTML = filtered
       .map((c, idx) => {
         const checked = state.compareIds.has(c.id) ? "checked" : "";
         const color = PALETTE[idx % PALETTE.length];
@@ -331,7 +361,7 @@
           ? "Andamento percentuale relativo rispetto al primo giorno di monitoraggio"
           : "Confronto diretto prezzi in EUR";
 
-      state.cruises.forEach((c, idx) => {
+      getFilteredCruises().forEach((c, idx) => {
         if (!state.compareIds.has(c.id)) return;
         const snaps = filterByRange(c.snapshots || []).filter(
           (s) => s.status === "ok" && s.price_eur !== null
@@ -413,7 +443,8 @@
   }
 
   function renderSummaryTable() {
-    els.summaryBody.innerHTML = state.cruises
+    const filtered = getFilteredCruises();
+    els.summaryBody.innerHTML = filtered
       .map((c) => {
         const st = computeStats(c);
         const isMsc = c.company.toLowerCase().includes("msc");
@@ -589,6 +620,18 @@
   function bindEvents() {
     els.btnTheme.addEventListener("click", toggleTheme);
 
+    els.companyFilter.addEventListener("change", (e) => {
+      state.companyFilter = e.target.value;
+      renderSelectAndToggles();
+      renderAll();
+    });
+
+    els.monthFilter.addEventListener("change", (e) => {
+      state.monthFilter = e.target.value;
+      renderSelectAndToggles();
+      renderAll();
+    });
+
     els.cruiseSelect.addEventListener("change", (e) => {
       state.selectedId = e.target.value;
       renderAll();
@@ -660,7 +703,7 @@
         return;
       }
       state.selectedId = state.cruises[0].id;
-      state.cruises.forEach((c) => state.compareIds.add(c.id));
+      state.cruises.slice(0, 6).forEach((c) => state.compareIds.add(c.id));
 
       if (data.updated_at) {
         const dt = new Date(data.updated_at);

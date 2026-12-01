@@ -36,6 +36,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     docs_data_dir = None if args.no_docs_sync else Path(args.docs_data_dir)
     history = load_history(data_dir / "history.json")
     session = build_http_session()
+    adapter_cache: dict[type, object] = {}
 
     ok_count = 0
     err_count = 0
@@ -44,6 +45,11 @@ def cmd_run(args: argparse.Namespace) -> int:
         print(f"[{cruise.id}] Controllo {cruise.name} ({cruise.departure_date or 'auto'})...")
         try:
             adapter = select_adapter(cruise, session=session)
+            cls = type(adapter)
+            if cls in adapter_cache:
+                adapter = adapter_cache[cls]  # type: ignore[assignment]
+            else:
+                adapter_cache[cls] = adapter
             snapshot = adapter.fetch_snapshot(cruise)
         except Exception as exc:
             obs_date, ts = current_rome_date_and_iso()

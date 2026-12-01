@@ -39,6 +39,24 @@
 
     <!-- Controlli principali -->
     <section class="controls-bar card">
+      <div class="control-group" style="flex: 0 1 170px;">
+        <label for="company-filter">Compagnia</label>
+        <select id="company-filter">
+          <option value="all">Tutte</option>
+          <option value="costa">Costa Crociere</option>
+          <option value="msc">MSC Crociere</option>
+        </select>
+      </div>
+
+      <div class="control-group" style="flex: 0 1 160px;">
+        <label for="month-filter">Mese partenza</label>
+        <select id="month-filter">
+          <option value="all">Tutti</option>
+          <option value="2027-07">Luglio 2027</option>
+          <option value="2027-09">Settembre 2027</option>
+        </select>
+      </div>
+
       <div class="control-group">
         <label for="cruise-select">Crociera selezionata</label>
         <select id="cruise-select"></select>

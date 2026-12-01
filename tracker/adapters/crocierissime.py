@@ -38,6 +38,8 @@ class CrocierissimeAdapter(BaseAdapter):
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         super().__init__(*args, **kwargs)
         self._site_config: tuple[str, str] | None = None
+        self._html_cache: dict[str, tuple[dict[str, Any], str | None]] = {}
+        self._departures_cache: dict[str, list[dict[str, Any]]] = {}
 
     def _get_site_config(self) -> tuple[str, str]:
         """Return (backend_prefix, site_id) from /config/config.js with fallback."""
@@ -196,11 +198,15 @@ class CrocierissimeAdapter(BaseAdapter):
         """Fetch live cruise pricing snapshot from Crocierissime."""
         obs_date, timestamp = current_rome_date_and_iso()
 
-        html_resp = self.session.get(cruise.url, timeout=self.timeout)
-        html_resp.raise_for_status()
-        meta = self.parse_html_metadata(html_resp.text)
+        if cruise.url in self._html_cache:
+            meta, cruise_id = self._html_cache[cruise.url]
+        else:
+            html_resp = self.session.get(cruise.url, timeout=self.timeout)
+            html_resp.raise_for_status()
+            meta = self.parse_html_metadata(html_resp.text)
+            cruise_id = self.extract_cruise_id(cruise.url, html_resp.text)
+            self._html_cache[cruise.url] = (meta, cruise_id)
 
-        cruise_id = self.extract_cruise_id(cruise.url, html_resp.text)
         company = meta["company"] or cruise.company
 
         if not cruise_id:
@@ -233,19 +239,23 @@ class CrocierissimeAdapter(BaseAdapter):
             )
 
         backend_prefix, site_id = self._get_site_config()
-        departures_url = (
-            f"https://www.crocierissime.it{backend_prefix}"
-            f"/product/site/{site_id}/cruise/{cruise_id}/departures"
-        )
-        dep_resp = self.session.get(
-            departures_url,
-            headers={"Accept": "application/json"},
-            timeout=self.timeout,
-        )
-        dep_resp.raise_for_status()
-        departures = dep_resp.json()
-        if not isinstance(departures, list):
-            departures = departures.get("departures", []) if isinstance(departures, dict) else []
+        if cruise_id in self._departures_cache:
+            departures = self._departures_cache[cruise_id]
+        else:
+            departures_url = (
+                f"https://www.crocierissime.it{backend_prefix}"
+                f"/product/site/{site_id}/cruise/{cruise_id}/departures"
+            )
+            dep_resp = self.session.get(
+                departures_url,
+                headers={"Accept": "application/json"},
+                timeout=self.timeout,
+            )
+            dep_resp.raise_for_status()
+            departures = dep_resp.json()
+            if not isinstance(departures, list):
+                departures = departures.get("departures", []) if isinstance(departures, dict) else []
+            self._departures_cache[cruise_id] = departures
 
         selected = self.select_departure(departures, cruise.departure_date)
         if selected is None:
