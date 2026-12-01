@@ -301,13 +301,7 @@
       ? `Fonti attive: ${activeSources.join(" · ")}`
       : `${st.validCount} rilevamenti validi`;
 
-    if (st.count <= 1) {
-      els.infoBanner.classList.remove("hidden");
-      els.infoBanner.textContent =
-        "Raccolta appena avviata (1 giorno disponibile): da oggi in poi il workflow giornaliero aggiungerà un nuovo punto ogni giorno per costruire la curva dei prezzi estivi.";
-    } else {
-      els.infoBanner.classList.add("hidden");
-    }
+    els.infoBanner.classList.add("hidden");
   }
 
   function renderChart() {
@@ -320,14 +314,8 @@
     const gridColor = "rgba(148, 163, 184, 0.14)";
     const textColor = "#cbd5e1";
 
-    els.chartTitle.textContent = `Andamento Prezzi — ${cruise.name}`;
-    els.chartSubtitle.textContent = [
-      SOURCE_LABELS[state.activeSource] || state.activeSource,
-      cruise.ship,
-      cruise.departure_date ? `Partenza ${fmtDate(cruise.departure_date)}` : null,
-    ]
-      .filter(Boolean)
-      .join(" • ");
+    els.chartTitle.textContent = "Andamento Prezzi";
+    els.chartSubtitle.textContent = SOURCE_LABELS[state.activeSource] || "EUR / persona";
 
     const snaps = filterByRange(cruise.snapshots || []);
     const datasets = [];
