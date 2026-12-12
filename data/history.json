@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:40:47Z",
+  "updated_at": "2026-12-12T00:01:27Z",
   "cruises": {
     "costa-smeralda-luglio-2027": {
       "id": "costa-smeralda-luglio-2027",
@@ -644,6 +644,71 @@
                 "suite": 2619.0
               },
               "fare_type": "PROMO",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 949.0,
+              "cabin_prices": {
+                "interior": 949.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/491/CIV07AD6/SM07270715",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1129.0,
+              "cabin_prices": {
+                "interior": 1129.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CIV07AD6/SM07270715.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:37Z",
+          "price_eur": 1129.0,
+          "cabin_prices": {
+            "interior": 1129.0,
+            "exterior": 1359.0,
+            "balcony": 1479.0,
+            "suite": 2619.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1129.0,
+              "cabin_prices": {
+                "interior": 1129.0,
+                "exterior": 1359.0,
+                "balcony": 1479.0,
+                "suite": 2619.0
+              },
+              "fare_type": "MYCRUISE",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -1369,6 +1434,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:39Z",
+          "price_eur": 1079.0,
+          "cabin_prices": {
+            "interior": 1079.0,
+            "exterior": 1309.0,
+            "balcony": 1429.0,
+            "suite": 2729.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": 1309.0,
+                "balcony": 1429.0,
+                "suite": 2729.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/543/CIV07ADQ/TO07270716",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
+              "error": null
+            }
+          }
         }
       ],
       "offer_url": "https://www.costacrociere.it/cruises/CIV07ADQ/TO07270716.html",
@@ -1908,6 +2038,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:40Z",
+          "price_eur": 919.0,
+          "cabin_prices": {
+            "interior": 919.0,
+            "exterior": 1049.0,
+            "balcony": 1439.0,
+            "suite": 1639.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 919.0,
+              "cabin_prices": {
+                "interior": 919.0,
+                "exterior": 1049.0,
+                "balcony": 1439.0,
+                "suite": 1639.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-9717826",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1010.0,
+              "cabin_prices": {
+                "interior": 1010.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/24/UXOC/AX20270718VCEVCE",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -2288,6 +2468,41 @@
                 "suite": 1609.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:41Z",
+          "price_eur": 949.0,
+          "cabin_prices": {
+            "interior": 949.0,
+            "exterior": 1059.0,
+            "balcony": 1159.0,
+            "suite": 1499.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 949.0,
+              "cabin_prices": {
+                "interior": 949.0,
+                "exterior": 1059.0,
+                "balcony": 1159.0,
+                "suite": 1499.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -2926,6 +3141,71 @@
                 "suite": 1929.0
               },
               "fare_type": "PROMO",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-deliziosa-adriatico-12241063",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1299.0,
+              "cabin_prices": {
+                "interior": 1299.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/3/PMA07A3Y/DE07270717",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1349.0,
+              "cabin_prices": {
+                "interior": 1349.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/PMA07A3Y/DE07270717.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:42Z",
+          "price_eur": 1349.0,
+          "cabin_prices": {
+            "interior": 1349.0,
+            "exterior": 1579.0,
+            "balcony": 1699.0,
+            "suite": 1929.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1349.0,
+              "cabin_prices": {
+                "interior": 1349.0,
+                "exterior": 1579.0,
+                "balcony": 1699.0,
+                "suite": 1929.0
+              },
+              "fare_type": "MYCRUISE",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -3633,6 +3913,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:43Z",
+          "price_eur": 1299.0,
+          "cabin_prices": {
+            "interior": 1299.0,
+            "exterior": 1599.0,
+            "balcony": 1799.0,
+            "suite": 2039.0
+          },
+          "package_price_eur": 1929.0,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1299.0,
+              "cabin_prices": {
+                "interior": 1299.0,
+                "exterior": 1599.0,
+                "balcony": 1799.0,
+                "suite": 2039.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-diadema-europa-del-nord-5951623",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 929.0,
+              "cabin_prices": {
+                "interior": 929.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/130/CPH07A3T/DI07270710",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1299.0,
+              "cabin_prices": {
+                "interior": 1299.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CPH07A3T/DI07270710.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -4303,6 +4648,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:45Z",
+          "price_eur": 1029.0,
+          "cabin_prices": {
+            "interior": 1029.0,
+            "exterior": 1229.0,
+            "balcony": 1379.0,
+            "suite": 1559.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1029.0,
+              "cabin_prices": {
+                "interior": 1029.0,
+                "exterior": 1229.0,
+                "balcony": 1379.0,
+                "suite": 1559.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-fascinosa-mediterraneo-12113288",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 849.0,
+              "cabin_prices": {
+                "interior": 849.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/4/SVN07AAK/FS07270718",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1029.0,
+              "cabin_prices": {
+                "interior": 1029.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/SVN07AAK/FS07270718.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -4912,6 +5322,71 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:15Z",
+          "price_eur": 1499.0,
+          "cabin_prices": {
+            "interior": 1499.0,
+            "exterior": 1899.0,
+            "balcony": 2249.0,
+            "suite": 2559.0
+          },
+          "package_price_eur": 2119.0,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1499.0,
+              "cabin_prices": {
+                "interior": 1499.0,
+                "exterior": 1899.0,
+                "balcony": 2249.0,
+                "suite": 2559.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-favolosa-fiordi-scandinavia-11736485",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1499.0,
+              "cabin_prices": {
+                "interior": 1499.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/5/HAM09A0G/FA09270712",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1479.0,
+              "cabin_prices": {
+                "interior": 1479.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/HAM09A0G/FA09270712.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:46Z",
           "price_eur": 1499.0,
           "cabin_prices": {
             "interior": 1499.0,
@@ -5643,6 +6118,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:47Z",
+          "price_eur": 1099.0,
+          "cabin_prices": {
+            "interior": 1099.0,
+            "exterior": 1329.0,
+            "balcony": 1519.0,
+            "suite": 1719.0
+          },
+          "package_price_eur": 1649.0,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1099.0,
+              "cabin_prices": {
+                "interior": 1099.0,
+                "exterior": 1329.0,
+                "balcony": 1519.0,
+                "suite": 1719.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-pacifica-isole-greche-12213946",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 899.0,
+              "cabin_prices": {
+                "interior": 899.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/11/ATH07A2I/PA07270716",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1099.0,
+              "cabin_prices": {
+                "interior": 1099.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/ATH07A2I/PA07270716.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -6117,6 +6657,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:18Z",
+          "price_eur": 999.0,
+          "cabin_prices": {
+            "interior": 999.0,
+            "exterior": null,
+            "balcony": null,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "Cabina Interna",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "ticketcrociere": {
+              "price_eur": 919.0,
+              "cabin_prices": {
+                "interior": 919.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/12/CTA07A1H/SE07270710",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 999.0,
+              "cabin_prices": {
+                "interior": 999.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CTA07A1H/SE07270710.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:49Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -6771,6 +7361,71 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:19Z",
+          "price_eur": 1349.0,
+          "cabin_prices": {
+            "interior": 1349.0,
+            "exterior": 1549.0,
+            "balcony": 1649.0,
+            "suite": 1869.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1349.0,
+              "cabin_prices": {
+                "interior": 1349.0,
+                "exterior": 1549.0,
+                "balcony": 1649.0,
+                "suite": 1869.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-deliziosa-isole-greche-11402969",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1349.0,
+              "cabin_prices": {
+                "interior": 1349.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/3/PMA07A39/DE07270918",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1349.0,
+              "cabin_prices": {
+                "interior": 1349.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/PMA07A39/DE07270918.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:49Z",
           "price_eur": 1349.0,
           "cabin_prices": {
             "interior": 1349.0,
@@ -7502,6 +8157,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:51Z",
+          "price_eur": 1249.0,
+          "cabin_prices": {
+            "interior": 1249.0,
+            "exterior": 1549.0,
+            "balcony": 1849.0,
+            "suite": 2099.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1249.0,
+              "cabin_prices": {
+                "interior": 1249.0,
+                "exterior": 1549.0,
+                "balcony": 1849.0,
+                "suite": 2099.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-diadema-mediterraneo-12136609",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1249.0,
+              "cabin_prices": {
+                "interior": 1249.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/130/SVN10A2H/DI10270922",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1249.0,
+              "cabin_prices": {
+                "interior": 1249.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/SVN10A2H/DI10270922.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -8000,6 +8720,56 @@
                 "suite": 1409.0
               },
               "fare_type": "PROMO",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-fascinosa-mediterraneo-12112861",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 949.0,
+              "cabin_prices": {
+                "interior": 949.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CIV07ABU/FS07270921.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:52Z",
+          "price_eur": 949.0,
+          "cabin_prices": {
+            "interior": 949.0,
+            "exterior": 1119.0,
+            "balcony": 1249.0,
+            "suite": 1409.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 949.0,
+              "cabin_prices": {
+                "interior": 949.0,
+                "exterior": 1119.0,
+                "balcony": 1249.0,
+                "suite": 1409.0
+              },
+              "fare_type": "MYCRUISE",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -8654,6 +9424,71 @@
                 "suite": 1639.0
               },
               "fare_type": "PROMO",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-favolosa-europa-del-nord-12701553",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 699.0,
+              "cabin_prices": {
+                "interior": 699.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/5/HAM07A0L/FA07270912",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 999.0,
+              "cabin_prices": {
+                "interior": 999.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/HAM07A0L/FA07270912.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:53Z",
+          "price_eur": 999.0,
+          "cabin_prices": {
+            "interior": 999.0,
+            "exterior": 1249.0,
+            "balcony": 1449.0,
+            "suite": 1639.0
+          },
+          "package_price_eur": 1619.0,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 999.0,
+              "cabin_prices": {
+                "interior": 999.0,
+                "exterior": 1249.0,
+                "balcony": 1449.0,
+                "suite": 1639.0
+              },
+              "fare_type": "MYCRUISE",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -9361,6 +10196,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:54Z",
+          "price_eur": 1139.0,
+          "cabin_prices": {
+            "interior": 1139.0,
+            "exterior": 1339.0,
+            "balcony": 1489.0,
+            "suite": 1689.0
+          },
+          "package_price_eur": 1659.0,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1139.0,
+              "cabin_prices": {
+                "interior": 1139.0,
+                "exterior": 1339.0,
+                "balcony": 1489.0,
+                "suite": 1689.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-pacifica-isole-greche-13159766",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 889.0,
+              "cabin_prices": {
+                "interior": 889.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/11/ATH07A39/PA07270924",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1139.0,
+              "cabin_prices": {
+                "interior": 1139.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/ATH07A39/PA07270924.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -9700,6 +10600,41 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:24Z",
+          "price_eur": 679.0,
+          "cabin_prices": {
+            "interior": 679.0,
+            "exterior": null,
+            "balcony": null,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "Cabina Interna",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "costa": {
+              "price_eur": 679.0,
+              "cabin_prices": {
+                "interior": 679.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CTA06A0C/SE06270915.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:55Z",
           "price_eur": 679.0,
           "cabin_prices": {
             "interior": 679.0,
@@ -10338,6 +11273,71 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:24Z",
+          "price_eur": 1079.0,
+          "cabin_prices": {
+            "interior": 1079.0,
+            "exterior": 1259.0,
+            "balcony": 1359.0,
+            "suite": 2449.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": 1259.0,
+                "balcony": 1359.0,
+                "suite": 2449.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-smeralda-mediterraneo-6456444",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/491/CIV07AD5/SM07270909",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 1079.0,
+              "cabin_prices": {
+                "interior": 1079.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CIV07AD5/SM07270909.html",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:56Z",
           "price_eur": 1079.0,
           "cabin_prices": {
             "interior": 1079.0,
@@ -11069,6 +12069,71 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:56Z",
+          "price_eur": 999.0,
+          "cabin_prices": {
+            "interior": 999.0,
+            "exterior": 1179.0,
+            "balcony": 1279.0,
+            "suite": 2119.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "MYCRUISE",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 999.0,
+              "cabin_prices": {
+                "interior": 999.0,
+                "exterior": 1179.0,
+                "balcony": 1279.0,
+                "suite": 2119.0
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-toscana-mediterraneo-10646603",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 819.0,
+              "cabin_prices": {
+                "interior": 819.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/costa-crociere/croc/543/CIV07AAI/TO07270917",
+              "error": null
+            },
+            "costa": {
+              "price_eur": 999.0,
+              "cabin_prices": {
+                "interior": 999.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": "MYCRUISE",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.costacrociere.it/cruises/CIV07AAI/TO07270917.html",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -11589,6 +12654,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:57Z",
+          "price_eur": 789.0,
+          "cabin_prices": {
+            "interior": 789.0,
+            "exterior": 909.0,
+            "balcony": 1279.0,
+            "suite": 1469.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 789.0,
+              "cabin_prices": {
+                "interior": 789.0,
+                "exterior": 909.0,
+                "balcony": 1279.0,
+                "suite": 1469.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-armonia-adriatico-11354942",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 880.0,
+              "cabin_prices": {
+                "interior": 880.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/24/UZQH/AX20270912VCEVCE",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -12062,6 +13177,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:26Z",
+          "price_eur": 1179.0,
+          "cabin_prices": {
+            "interior": 1179.0,
+            "exterior": 1539.0,
+            "balcony": 1679.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1179.0,
+              "cabin_prices": {
+                "interior": 1179.0,
+                "exterior": 1539.0,
+                "balcony": 1679.0,
+                "suite": null
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-bellissima-yang-tse-13039526",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 657.0,
+              "cabin_prices": {
+                "interior": 657.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/456/UZN0/BE20270930SHASHA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:58Z",
           "price_eur": 1179.0,
           "cabin_prices": {
             "interior": 1179.0,
@@ -12627,6 +13792,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:59Z",
+          "price_eur": 939.0,
+          "cabin_prices": {
+            "interior": 939.0,
+            "exterior": 1069.0,
+            "balcony": 1179.0,
+            "suite": 1539.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 939.0,
+              "cabin_prices": {
+                "interior": 939.0,
+                "exterior": 1069.0,
+                "balcony": 1179.0,
+                "suite": 1539.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-divina-mediterraneo-10843646",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1030.0,
+              "cabin_prices": {
+                "interior": 1030.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/25/UXNX/DI20270917CVVCVV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -13122,6 +14337,56 @@
                 "exterior": 1619.0,
                 "balcony": 1919.0,
                 "suite": 2549.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1370.0,
+              "cabin_prices": {
+                "interior": 1370.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/649/UYAJ/ER20270718CPHCPH",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:00:59Z",
+          "price_eur": 1279.0,
+          "cabin_prices": {
+            "interior": 1279.0,
+            "exterior": 1619.0,
+            "balcony": 1919.0,
+            "suite": 2329.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1279.0,
+              "cabin_prices": {
+                "interior": 1279.0,
+                "exterior": 1619.0,
+                "balcony": 1919.0,
+                "suite": 2329.0
               },
               "fare_type": "EARLYBKG",
               "filling_rate": null,
@@ -13665,6 +14930,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:00Z",
+          "price_eur": 1039.0,
+          "cabin_prices": {
+            "interior": 1039.0,
+            "exterior": 1299.0,
+            "balcony": 1579.0,
+            "suite": 2159.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1039.0,
+              "cabin_prices": {
+                "interior": 1039.0,
+                "exterior": 1299.0,
+                "balcony": 1579.0,
+                "suite": 2159.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-euribia-europa-del-nord-7036560",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1130.0,
+              "cabin_prices": {
+                "interior": 1130.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/649/UYAJ/ER20270912CPHCPH",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -14138,6 +15453,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:28Z",
+          "price_eur": 1039.0,
+          "cabin_prices": {
+            "interior": 1039.0,
+            "exterior": 1139.0,
+            "balcony": 1219.0,
+            "suite": 1549.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1039.0,
+              "cabin_prices": {
+                "interior": 1039.0,
+                "exterior": 1139.0,
+                "balcony": 1219.0,
+                "suite": 1549.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1130.0,
+              "cabin_prices": {
+                "interior": 1130.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/26/UXJC/FA20270712CVVCVV",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:00Z",
           "price_eur": 1039.0,
           "cabin_prices": {
             "interior": 1039.0,
@@ -14703,6 +16068,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:01Z",
+          "price_eur": 899.0,
+          "cabin_prices": {
+            "interior": 899.0,
+            "exterior": 999.0,
+            "balcony": 1019.0,
+            "suite": 1449.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 899.0,
+              "cabin_prices": {
+                "interior": 899.0,
+                "exterior": 999.0,
+                "balcony": 1019.0,
+                "suite": 1449.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-fantasia-mediterraneo-10600197",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 990.0,
+              "cabin_prices": {
+                "interior": 990.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/26/UXJC/FA20270913CVVCVV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -15176,6 +16591,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:29Z",
+          "price_eur": 669.0,
+          "cabin_prices": {
+            "interior": 669.0,
+            "exterior": 789.0,
+            "balcony": 869.0,
+            "suite": 2019.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 669.0,
+              "cabin_prices": {
+                "interior": 669.0,
+                "exterior": 789.0,
+                "balcony": 869.0,
+                "suite": 2019.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8107369",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 774.0,
+              "cabin_prices": {
+                "interior": 774.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/496/UXTS/GR20270717CPVCPV",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:02Z",
           "price_eur": 669.0,
           "cabin_prices": {
             "interior": 669.0,
@@ -15741,6 +17206,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:02Z",
+          "price_eur": 439.0,
+          "cabin_prices": {
+            "interior": 439.0,
+            "exterior": 549.0,
+            "balcony": 619.0,
+            "suite": 1229.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 439.0,
+              "cabin_prices": {
+                "interior": 439.0,
+                "exterior": 549.0,
+                "balcony": 619.0,
+                "suite": 1229.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-grandiosa-caraibi-8835660",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 544.0,
+              "cabin_prices": {
+                "interior": 544.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/496/UXTR/GR20270918CPVCPV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -16238,6 +17753,56 @@
                 "suite": 1569.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 840.0,
+              "cabin_prices": {
+                "interior": 840.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/27/UXO6/LX20270717VCEVCE",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:03Z",
+          "price_eur": 749.0,
+          "cabin_prices": {
+            "interior": 749.0,
+            "exterior": 829.0,
+            "balcony": 1159.0,
+            "suite": 1369.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 749.0,
+              "cabin_prices": {
+                "interior": 749.0,
+                "exterior": 829.0,
+                "balcony": 1159.0,
+                "suite": 1369.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -16779,6 +18344,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:04Z",
+          "price_eur": 689.0,
+          "cabin_prices": {
+            "interior": 689.0,
+            "exterior": 769.0,
+            "balcony": 1099.0,
+            "suite": 1309.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 689.0,
+              "cabin_prices": {
+                "interior": 689.0,
+                "exterior": 769.0,
+                "balcony": 1099.0,
+                "suite": 1309.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-lirica-adriatico-10843681",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 780.0,
+              "cabin_prices": {
+                "interior": 780.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/27/UXO6/LX20270918VCEVCE",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -17117,6 +18732,41 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:31Z",
+          "price_eur": 1109.0,
+          "cabin_prices": {
+            "interior": 1109.0,
+            "exterior": 1279.0,
+            "balcony": 1529.0,
+            "suite": 2159.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1109.0,
+              "cabin_prices": {
+                "interior": 1109.0,
+                "exterior": 1279.0,
+                "balcony": 1529.0,
+                "suite": 2159.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-13043679",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:04Z",
           "price_eur": 1109.0,
           "cabin_prices": {
             "interior": 1109.0,
@@ -17666,6 +19316,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:05Z",
+          "price_eur": 949.0,
+          "cabin_prices": {
+            "interior": 949.0,
+            "exterior": 1089.0,
+            "balcony": 1279.0,
+            "suite": 1949.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 949.0,
+              "cabin_prices": {
+                "interior": 949.0,
+                "exterior": 1089.0,
+                "balcony": 1279.0,
+                "suite": 1949.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-magnifica-europa-del-nord-12635031",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1040.0,
+              "cabin_prices": {
+                "interior": 1040.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/28/UYCI/MA20270911CPHCPH",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -18185,6 +19885,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:06Z",
+          "price_eur": 639.0,
+          "cabin_prices": {
+            "interior": 639.0,
+            "exterior": 759.0,
+            "balcony": 869.0,
+            "suite": 1839.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 639.0,
+              "cabin_prices": {
+                "interior": 639.0,
+                "exterior": 759.0,
+                "balcony": 869.0,
+                "suite": 1839.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-atlantico-11417117",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 717.0,
+              "cabin_prices": {
+                "interior": 717.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/418/UY6U/MR20270704SOUSOU",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -18682,6 +20432,56 @@
                 "suite": 2599.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-meraviglia-europa-del-nord-11767307",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 750.0,
+              "cabin_prices": {
+                "interior": 750.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/418/UZ6Z/MR20270925SOUSOU",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:07Z",
+          "price_eur": 659.0,
+          "cabin_prices": {
+            "interior": 659.0,
+            "exterior": 799.0,
+            "balcony": 949.0,
+            "suite": 2099.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 659.0,
+              "cabin_prices": {
+                "interior": 659.0,
+                "exterior": 799.0,
+                "balcony": 949.0,
+                "suite": 2099.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -19223,6 +21023,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:08Z",
+          "price_eur": 939.0,
+          "cabin_prices": {
+            "interior": 939.0,
+            "exterior": 1029.0,
+            "balcony": 1109.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 939.0,
+              "cabin_prices": {
+                "interior": 939.0,
+                "exterior": 1029.0,
+                "balcony": 1109.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1030.0,
+              "cabin_prices": {
+                "interior": 1030.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/30/UXK8/MU20270718CVVCVV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -19742,6 +21592,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:09Z",
+          "price_eur": 699.0,
+          "cabin_prices": {
+            "interior": 699.0,
+            "exterior": 779.0,
+            "balcony": 909.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 699.0,
+              "cabin_prices": {
+                "interior": 699.0,
+                "exterior": 779.0,
+                "balcony": 909.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-musica-mediterraneo-10277935",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 790.0,
+              "cabin_prices": {
+                "interior": 790.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/30/UXK8/MU20270912CVVCVV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -20239,6 +22139,56 @@
                 "suite": 1969.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10789485",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1030.0,
+              "cabin_prices": {
+                "interior": 1030.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/31/UXNA/OX20270716FDFFDF",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:09Z",
+          "price_eur": 939.0,
+          "cabin_prices": {
+            "interior": 939.0,
+            "exterior": 1059.0,
+            "balcony": 1429.0,
+            "suite": 1899.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 939.0,
+              "cabin_prices": {
+                "interior": 939.0,
+                "exterior": 1059.0,
+                "balcony": 1429.0,
+                "suite": 1899.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -20780,6 +22730,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:10Z",
+          "price_eur": 609.0,
+          "cabin_prices": {
+            "interior": 609.0,
+            "exterior": 769.0,
+            "balcony": 1099.0,
+            "suite": 1339.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 609.0,
+              "cabin_prices": {
+                "interior": 609.0,
+                "exterior": 769.0,
+                "balcony": 1099.0,
+                "suite": 1339.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-opera-caraibi-10256072",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 700.0,
+              "cabin_prices": {
+                "interior": 700.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/31/UXIW/OX20270913LRMLRM",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -21299,6 +23299,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:11Z",
+          "price_eur": 989.0,
+          "cabin_prices": {
+            "interior": 989.0,
+            "exterior": 1079.0,
+            "balcony": 1169.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 989.0,
+              "cabin_prices": {
+                "interior": 989.0,
+                "exterior": 1079.0,
+                "balcony": 1169.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11606512",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1080.0,
+              "cabin_prices": {
+                "interior": 1080.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/32/UYLX/OR20270717BRIBRI",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -21796,6 +23846,56 @@
                 "suite": null
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-orchestra-isole-greche-11986344",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1080.0,
+              "cabin_prices": {
+                "interior": 1080.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/32/UZAZ/OR20270918BRIBRI",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:12Z",
+          "price_eur": 989.0,
+          "cabin_prices": {
+            "interior": 989.0,
+            "exterior": 1099.0,
+            "balcony": 1239.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 989.0,
+              "cabin_prices": {
+                "interior": 989.0,
+                "exterior": 1099.0,
+                "balcony": 1239.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -22337,6 +24437,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:13Z",
+          "price_eur": 769.0,
+          "cabin_prices": {
+            "interior": 769.0,
+            "exterior": 869.0,
+            "balcony": 1189.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 769.0,
+              "cabin_prices": {
+                "interior": 769.0,
+                "exterior": 869.0,
+                "balcony": 1189.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 874.0,
+              "cabin_prices": {
+                "interior": 874.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/33/UY3G/PO20270712SEASEA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -22856,6 +25006,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:14Z",
+          "price_eur": 749.0,
+          "cabin_prices": {
+            "interior": 749.0,
+            "exterior": 909.0,
+            "balcony": 1269.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 749.0,
+              "cabin_prices": {
+                "interior": 749.0,
+                "exterior": 909.0,
+                "balcony": 1269.0,
+                "suite": null
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-poesia-alaska-9159764",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 854.0,
+              "cabin_prices": {
+                "interior": 854.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/33/UY3G/PO20270913SEASEA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -23353,6 +25553,56 @@
                 "suite": 1279.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 744.0,
+              "cabin_prices": {
+                "interior": 744.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/639/UXIB/SC20270718GLSGLS",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:14Z",
+          "price_eur": 639.0,
+          "cabin_prices": {
+            "interior": 639.0,
+            "exterior": 729.0,
+            "balcony": 789.0,
+            "suite": 1069.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 639.0,
+              "cabin_prices": {
+                "interior": 639.0,
+                "exterior": 729.0,
+                "balcony": 789.0,
+                "suite": 1069.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -23894,6 +26144,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:15Z",
+          "price_eur": 379.0,
+          "cabin_prices": {
+            "interior": 379.0,
+            "exterior": 499.0,
+            "balcony": 569.0,
+            "suite": 929.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 379.0,
+              "cabin_prices": {
+                "interior": 379.0,
+                "exterior": 499.0,
+                "balcony": 569.0,
+                "suite": 929.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seascape-caraibi-7983048",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 484.0,
+              "cabin_prices": {
+                "interior": 484.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/639/UXIB/SC20270912GLSGLS",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -24391,6 +26691,56 @@
                 "suite": 1319.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaside-caraibi-11570324",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 439.0,
+              "cabin_prices": {
+                "interior": 439.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/444/UXTL/SE20270712MIAMIA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:15Z",
+          "price_eur": 699.0,
+          "cabin_prices": {
+            "interior": 699.0,
+            "exterior": 799.0,
+            "balcony": 879.0,
+            "suite": 1219.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 699.0,
+              "cabin_prices": {
+                "interior": 699.0,
+                "exterior": 799.0,
+                "balcony": 879.0,
+                "suite": 1219.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -24932,6 +27282,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:16Z",
+          "price_eur": 1159.0,
+          "cabin_prices": {
+            "interior": 1159.0,
+            "exterior": 1269.0,
+            "balcony": 1379.0,
+            "suite": 1689.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1159.0,
+              "cabin_prices": {
+                "interior": 1159.0,
+                "exterior": 1269.0,
+                "balcony": 1379.0,
+                "suite": 1689.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1250.0,
+              "cabin_prices": {
+                "interior": 1250.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/452/UXL5/SV20270713GOAGOA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -25429,6 +27829,56 @@
                 "suite": 1619.0
               },
               "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-seaview-mediterraneo-10279069",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1000.0,
+              "cabin_prices": {
+                "interior": 1000.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/452/UXL5/SV20270914GOAGOA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:17Z",
+          "price_eur": 909.0,
+          "cabin_prices": {
+            "interior": 909.0,
+            "exterior": 1039.0,
+            "balcony": 1109.0,
+            "suite": 1459.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 909.0,
+              "cabin_prices": {
+                "interior": 909.0,
+                "exterior": 1039.0,
+                "balcony": 1109.0,
+                "suite": 1459.0
+              },
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -25970,6 +28420,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:17Z",
+          "price_eur": 1419.0,
+          "cabin_prices": {
+            "interior": 1419.0,
+            "exterior": 1509.0,
+            "balcony": 2189.0,
+            "suite": 2349.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1419.0,
+              "cabin_prices": {
+                "interior": 1419.0,
+                "exterior": 1509.0,
+                "balcony": 2189.0,
+                "suite": 2349.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1549.0,
+              "cabin_prices": {
+                "interior": 1549.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/35/UYLQ/SX20270717GOAGOA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -26443,6 +28943,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:41Z",
+          "price_eur": 1289.0,
+          "cabin_prices": {
+            "interior": 1289.0,
+            "exterior": 1369.0,
+            "balcony": 2029.0,
+            "suite": 2219.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1289.0,
+              "cabin_prices": {
+                "interior": 1289.0,
+                "exterior": 1369.0,
+                "balcony": 2029.0,
+                "suite": 2219.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-sinfonia-mediterraneo-11606631",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1419.0,
+              "cabin_prices": {
+                "interior": 1419.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/35/UYL1/SX20270915GOAGOA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:18Z",
           "price_eur": 1289.0,
           "cabin_prices": {
             "interior": 1289.0,
@@ -27008,6 +29558,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:19Z",
+          "price_eur": 1439.0,
+          "cabin_prices": {
+            "interior": 1439.0,
+            "exterior": 1559.0,
+            "balcony": 1649.0,
+            "suite": 2139.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1439.0,
+              "cabin_prices": {
+                "interior": 1439.0,
+                "exterior": 1559.0,
+                "balcony": 1649.0,
+                "suite": 2139.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1556.0,
+              "cabin_prices": {
+                "interior": 1556.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/36/UXOR/SP20270711BRIBRI",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -27481,6 +30081,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:42Z",
+          "price_eur": 1579.0,
+          "cabin_prices": {
+            "interior": 1579.0,
+            "exterior": 1699.0,
+            "balcony": 1799.0,
+            "suite": 2229.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1579.0,
+              "cabin_prices": {
+                "interior": 1579.0,
+                "exterior": 1699.0,
+                "balcony": 1799.0,
+                "suite": 2229.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-splendida-adriatico-8284025",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1696.0,
+              "cabin_prices": {
+                "interior": 1696.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/36/UXOR/SP20270912BRIBRI",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:19Z",
           "price_eur": 1579.0,
           "cabin_prices": {
             "interior": 1579.0,
@@ -28046,6 +30696,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:20Z",
+          "price_eur": 1009.0,
+          "cabin_prices": {
+            "interior": 1009.0,
+            "exterior": 1159.0,
+            "balcony": 1309.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1009.0,
+              "cabin_prices": {
+                "interior": 1009.0,
+                "exterior": 1159.0,
+                "balcony": 1309.0,
+                "suite": null
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1100.0,
+              "cabin_prices": {
+                "interior": 1100.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/510/UY5W/VI20270717NAPNAP",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -28553,6 +31253,56 @@
               "price_eur": 1140.0,
               "cabin_prices": {
                 "interior": 1140.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/510/UY5W/VI20270918NAPNAP",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:21Z",
+          "price_eur": 859.0,
+          "cabin_prices": {
+            "interior": 859.0,
+            "exterior": 979.0,
+            "balcony": 1129.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 859.0,
+              "cabin_prices": {
+                "interior": 859.0,
+                "exterior": 979.0,
+                "balcony": 1129.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-virtuosa-mediterraneo-11417264",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 950.0,
+              "cabin_prices": {
+                "interior": 950.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -29084,6 +31834,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:21Z",
+          "price_eur": 1019.0,
+          "cabin_prices": {
+            "interior": 1019.0,
+            "exterior": 1179.0,
+            "balcony": 1269.0,
+            "suite": 1999.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1019.0,
+              "cabin_prices": {
+                "interior": 1019.0,
+                "exterior": 1179.0,
+                "balcony": 1269.0,
+                "suite": 1999.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-8100505",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1124.0,
+              "cabin_prices": {
+                "interior": 1124.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/701/UXID/AM20270717MIAMIA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -29557,6 +32357,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:45Z",
+          "price_eur": 629.0,
+          "cabin_prices": {
+            "interior": 629.0,
+            "exterior": 789.0,
+            "balcony": 879.0,
+            "suite": 1769.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 629.0,
+              "cabin_prices": {
+                "interior": 629.0,
+                "exterior": 789.0,
+                "balcony": 879.0,
+                "suite": 1769.0
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-america-caraibi-6585996",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 734.0,
+              "cabin_prices": {
+                "interior": 734.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/701/UXIC/AM20270918MIAMIA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:22Z",
           "price_eur": 629.0,
           "cabin_prices": {
             "interior": 629.0,
@@ -30122,6 +32972,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:23Z",
+          "price_eur": 1419.0,
+          "cabin_prices": {
+            "interior": 1419.0,
+            "exterior": 1579.0,
+            "balcony": 1709.0,
+            "suite": 2329.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1419.0,
+              "cabin_prices": {
+                "interior": 1419.0,
+                "exterior": 1579.0,
+                "balcony": 1709.0,
+                "suite": 2329.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1510.0,
+              "cabin_prices": {
+                "interior": 1510.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/746/UWXL/AS20270718GOAGOA",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -30595,6 +33495,56 @@
         {
           "date": "2026-12-11",
           "timestamp": "2026-12-10T23:40:46Z",
+          "price_eur": 1259.0,
+          "cabin_prices": {
+            "interior": 1259.0,
+            "exterior": 1429.0,
+            "balcony": 1529.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "EARLYBKG",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1259.0,
+              "cabin_prices": {
+                "interior": 1259.0,
+                "exterior": 1429.0,
+                "balcony": 1529.0,
+                "suite": null
+              },
+              "fare_type": "EARLYBKG",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-asia-mediterraneo-9774970",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1350.0,
+              "cabin_prices": {
+                "interior": 1350.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/746/UWXL/AS20270912GOAGOA",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:25Z",
           "price_eur": 1259.0,
           "cabin_prices": {
             "interior": 1259.0,
@@ -31160,6 +34110,56 @@
               "error": null
             }
           }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:25Z",
+          "price_eur": 1129.0,
+          "cabin_prices": {
+            "interior": 1129.0,
+            "exterior": 1349.0,
+            "balcony": 1459.0,
+            "suite": null
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1129.0,
+              "cabin_prices": {
+                "interior": 1129.0,
+                "exterior": 1349.0,
+                "balcony": 1459.0,
+                "suite": null
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1220.0,
+              "cabin_prices": {
+                "interior": 1220.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/551/UXJ2/EU20270714CVVCVV",
+              "error": null
+            }
+          }
         }
       ],
       "sources": {
@@ -31667,6 +34667,56 @@
               "price_eur": 1290.0,
               "cabin_prices": {
                 "interior": 1290.0,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
+              },
+              "fare_type": null,
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.ticketcrociere.it/it/co/msc-crociere/croc/551/UXJ2/EU20270915CVVCVV",
+              "error": null
+            }
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T00:01:26Z",
+          "price_eur": 1029.0,
+          "cabin_prices": {
+            "interior": 1029.0,
+            "exterior": 1179.0,
+            "balcony": 1259.0,
+            "suite": 1939.0
+          },
+          "package_price_eur": null,
+          "cabin_category": "INTERIOR",
+          "fare_type": "PROMOMKT",
+          "filling_rate": null,
+          "available": true,
+          "status": "ok",
+          "error": null,
+          "sources": {
+            "crocierissime": {
+              "price_eur": 1029.0,
+              "cabin_prices": {
+                "interior": 1029.0,
+                "exterior": 1179.0,
+                "balcony": 1259.0,
+                "suite": 1939.0
+              },
+              "fare_type": "PROMOMKT",
+              "filling_rate": null,
+              "available": true,
+              "status": "ok",
+              "url": "https://www.crocierissime.it/offerta-crociere/crociera-msc-msc-world-europa-mediterraneo-10276962",
+              "error": null
+            },
+            "ticketcrociere": {
+              "price_eur": 1120.0,
+              "cabin_prices": {
+                "interior": 1120.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
