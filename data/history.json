@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:01:27Z",
+  "updated_at": "2026-12-12T22:51:04Z",
   "cruises": {
     "costa-smeralda-luglio-2027": {
       "id": "costa-smeralda-luglio-2027",
@@ -684,7 +684,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:37Z",
+          "timestamp": "2026-12-12T22:50:07Z",
           "price_eur": 1129.0,
           "cabin_prices": {
             "interior": 1129.0,
@@ -1437,7 +1437,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:39Z",
+          "timestamp": "2026-12-12T22:50:09Z",
           "price_eur": 1079.0,
           "cabin_prices": {
             "interior": 1079.0,
@@ -2041,31 +2041,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:40Z",
-          "price_eur": 919.0,
+          "timestamp": "2026-12-12T22:50:11Z",
+          "price_eur": 929.0,
           "cabin_prices": {
-            "interior": 919.0,
+            "interior": 929.0,
             "exterior": 1049.0,
             "balcony": 1439.0,
             "suite": 1639.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 919.0,
+              "price_eur": 929.0,
               "cabin_prices": {
-                "interior": 919.0,
+                "interior": 929.0,
                 "exterior": 1049.0,
                 "balcony": 1439.0,
                 "suite": 1639.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -2073,9 +2073,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1010.0,
+              "price_eur": 1020.0,
               "cabin_prices": {
-                "interior": 1010.0,
+                "interior": 1020.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -2478,7 +2478,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:41Z",
+          "timestamp": "2026-12-12T22:50:12Z",
           "price_eur": 949.0,
           "cabin_prices": {
             "interior": 949.0,
@@ -3181,33 +3181,33 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:42Z",
-          "price_eur": 1349.0,
+          "timestamp": "2026-12-12T22:50:12Z",
+          "price_eur": 1219.0,
           "cabin_prices": {
-            "interior": 1349.0,
-            "exterior": 1579.0,
-            "balcony": 1699.0,
-            "suite": 1929.0
+            "interior": null,
+            "exterior": null,
+            "balcony": null,
+            "suite": null
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "MYCRUISE",
+          "fare_type": null,
           "filling_rate": null,
-          "available": true,
+          "available": false,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 1349.0,
+              "price_eur": 1219.0,
               "cabin_prices": {
-                "interior": 1349.0,
-                "exterior": 1579.0,
-                "balcony": 1699.0,
-                "suite": 1929.0
+                "interior": null,
+                "exterior": null,
+                "balcony": null,
+                "suite": null
               },
-              "fare_type": "MYCRUISE",
+              "fare_type": null,
               "filling_rate": null,
-              "available": true,
+              "available": false,
               "status": "ok",
               "url": "https://www.crocierissime.it/offerta-crociere/crociera-costa-crociere-costa-deliziosa-adriatico-12241063",
               "error": null
@@ -3916,7 +3916,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:43Z",
+          "timestamp": "2026-12-12T22:50:14Z",
           "price_eur": 1299.0,
           "cabin_prices": {
             "interior": 1299.0,
@@ -4651,7 +4651,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:45Z",
+          "timestamp": "2026-12-12T22:50:15Z",
           "price_eur": 1029.0,
           "cabin_prices": {
             "interior": 1029.0,
@@ -5386,15 +5386,15 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:46Z",
-          "price_eur": 1499.0,
+          "timestamp": "2026-12-12T22:50:17Z",
+          "price_eur": 1479.0,
           "cabin_prices": {
-            "interior": 1499.0,
+            "interior": 1479.0,
             "exterior": 1899.0,
-            "balcony": 2249.0,
-            "suite": 2559.0
+            "balcony": 2359.0,
+            "suite": 2679.0
           },
-          "package_price_eur": 2119.0,
+          "package_price_eur": 2099.0,
           "cabin_category": "INTERIOR",
           "fare_type": "MYCRUISE",
           "filling_rate": null,
@@ -5403,12 +5403,12 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 1499.0,
+              "price_eur": 1479.0,
               "cabin_prices": {
-                "interior": 1499.0,
+                "interior": 1479.0,
                 "exterior": 1899.0,
-                "balcony": 2249.0,
-                "suite": 2559.0
+                "balcony": 2359.0,
+                "suite": 2679.0
               },
               "fare_type": "MYCRUISE",
               "filling_rate": null,
@@ -6121,7 +6121,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:47Z",
+          "timestamp": "2026-12-12T22:50:18Z",
           "price_eur": 1099.0,
           "cabin_prices": {
             "interior": 1099.0,
@@ -6706,7 +6706,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:49Z",
+          "timestamp": "2026-12-12T22:50:20Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -7425,7 +7425,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:49Z",
+          "timestamp": "2026-12-12T22:50:21Z",
           "price_eur": 1349.0,
           "cabin_prices": {
             "interior": 1349.0,
@@ -8160,7 +8160,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:51Z",
+          "timestamp": "2026-12-12T22:50:23Z",
           "price_eur": 1249.0,
           "cabin_prices": {
             "interior": 1249.0,
@@ -8745,7 +8745,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:52Z",
+          "timestamp": "2026-12-12T22:50:24Z",
           "price_eur": 949.0,
           "cabin_prices": {
             "interior": 949.0,
@@ -9464,7 +9464,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:53Z",
+          "timestamp": "2026-12-12T22:50:25Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -10199,7 +10199,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:54Z",
+          "timestamp": "2026-12-12T22:50:27Z",
           "price_eur": 1139.0,
           "cabin_prices": {
             "interior": 1139.0,
@@ -10634,7 +10634,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:55Z",
+          "timestamp": "2026-12-12T22:50:28Z",
           "price_eur": 679.0,
           "cabin_prices": {
             "interior": 679.0,
@@ -11337,7 +11337,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:56Z",
+          "timestamp": "2026-12-12T22:50:29Z",
           "price_eur": 1079.0,
           "cabin_prices": {
             "interior": 1079.0,
@@ -12072,7 +12072,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:56Z",
+          "timestamp": "2026-12-12T22:50:30Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -12657,7 +12657,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:57Z",
+          "timestamp": "2026-12-12T22:50:31Z",
           "price_eur": 789.0,
           "cabin_prices": {
             "interior": 789.0,
@@ -13226,7 +13226,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:58Z",
+          "timestamp": "2026-12-12T22:50:32Z",
           "price_eur": 1179.0,
           "cabin_prices": {
             "interior": 1179.0,
@@ -13795,31 +13795,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:59Z",
-          "price_eur": 939.0,
+          "timestamp": "2026-12-12T22:50:33Z",
+          "price_eur": 949.0,
           "cabin_prices": {
-            "interior": 939.0,
+            "interior": 949.0,
             "exterior": 1069.0,
             "balcony": 1179.0,
             "suite": 1539.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 939.0,
+              "price_eur": 949.0,
               "cabin_prices": {
-                "interior": 939.0,
+                "interior": 949.0,
                 "exterior": 1069.0,
                 "balcony": 1179.0,
                 "suite": 1539.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -13827,9 +13827,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1030.0,
+              "price_eur": 1040.0,
               "cabin_prices": {
-                "interior": 1030.0,
+                "interior": 1040.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -14364,7 +14364,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:00:59Z",
+          "timestamp": "2026-12-12T22:50:33Z",
           "price_eur": 1279.0,
           "cabin_prices": {
             "interior": 1279.0,
@@ -14933,31 +14933,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:00Z",
-          "price_eur": 1039.0,
+          "timestamp": "2026-12-12T22:50:34Z",
+          "price_eur": 1139.0,
           "cabin_prices": {
-            "interior": 1039.0,
-            "exterior": 1299.0,
-            "balcony": 1579.0,
+            "interior": 1139.0,
+            "exterior": 1329.0,
+            "balcony": 1649.0,
             "suite": 2159.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 1039.0,
+              "price_eur": 1139.0,
               "cabin_prices": {
-                "interior": 1039.0,
-                "exterior": 1299.0,
-                "balcony": 1579.0,
+                "interior": 1139.0,
+                "exterior": 1329.0,
+                "balcony": 1649.0,
                 "suite": 2159.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -14965,9 +14965,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1130.0,
+              "price_eur": 1230.0,
               "cabin_prices": {
-                "interior": 1130.0,
+                "interior": 1230.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -15502,7 +15502,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:00Z",
+          "timestamp": "2026-12-12T22:50:35Z",
           "price_eur": 1039.0,
           "cabin_prices": {
             "interior": 1039.0,
@@ -16071,7 +16071,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:01Z",
+          "timestamp": "2026-12-12T22:50:36Z",
           "price_eur": 899.0,
           "cabin_prices": {
             "interior": 899.0,
@@ -16640,31 +16640,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:02Z",
-          "price_eur": 669.0,
+          "timestamp": "2026-12-12T22:50:36Z",
+          "price_eur": 639.0,
           "cabin_prices": {
-            "interior": 669.0,
-            "exterior": 789.0,
-            "balcony": 869.0,
-            "suite": 2019.0
+            "interior": 639.0,
+            "exterior": 749.0,
+            "balcony": 819.0,
+            "suite": 1849.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 669.0,
+              "price_eur": 639.0,
               "cabin_prices": {
-                "interior": 669.0,
-                "exterior": 789.0,
-                "balcony": 869.0,
-                "suite": 2019.0
+                "interior": 639.0,
+                "exterior": 749.0,
+                "balcony": 819.0,
+                "suite": 1849.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -16672,9 +16672,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 774.0,
+              "price_eur": 744.0,
               "cabin_prices": {
-                "interior": 774.0,
+                "interior": 744.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -17209,7 +17209,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:02Z",
+          "timestamp": "2026-12-12T22:50:37Z",
           "price_eur": 439.0,
           "cabin_prices": {
             "interior": 439.0,
@@ -17778,7 +17778,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:03Z",
+          "timestamp": "2026-12-12T22:50:38Z",
           "price_eur": 749.0,
           "cabin_prices": {
             "interior": 749.0,
@@ -18347,7 +18347,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:04Z",
+          "timestamp": "2026-12-12T22:50:39Z",
           "price_eur": 689.0,
           "cabin_prices": {
             "interior": 689.0,
@@ -18766,12 +18766,12 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:04Z",
+          "timestamp": "2026-12-12T22:50:39Z",
           "price_eur": 1109.0,
           "cabin_prices": {
             "interior": 1109.0,
             "exterior": 1279.0,
-            "balcony": 1529.0,
+            "balcony": 1579.0,
             "suite": 2159.0
           },
           "package_price_eur": null,
@@ -18787,7 +18787,7 @@
               "cabin_prices": {
                 "interior": 1109.0,
                 "exterior": 1279.0,
-                "balcony": 1529.0,
+                "balcony": 1579.0,
                 "suite": 2159.0
               },
               "fare_type": "EARLYBKG",
@@ -19319,31 +19319,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:05Z",
-          "price_eur": 949.0,
+          "timestamp": "2026-12-12T22:50:40Z",
+          "price_eur": 969.0,
           "cabin_prices": {
-            "interior": 949.0,
+            "interior": 969.0,
             "exterior": 1089.0,
-            "balcony": 1279.0,
+            "balcony": 1289.0,
             "suite": 1949.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 949.0,
+              "price_eur": 969.0,
               "cabin_prices": {
-                "interior": 949.0,
+                "interior": 969.0,
                 "exterior": 1089.0,
-                "balcony": 1279.0,
+                "balcony": 1289.0,
                 "suite": 1949.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -19351,9 +19351,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1040.0,
+              "price_eur": 1060.0,
               "cabin_prices": {
-                "interior": 1040.0,
+                "interior": 1060.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -19888,7 +19888,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:06Z",
+          "timestamp": "2026-12-12T22:50:41Z",
           "price_eur": 639.0,
           "cabin_prices": {
             "interior": 639.0,
@@ -20457,7 +20457,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:07Z",
+          "timestamp": "2026-12-12T22:50:42Z",
           "price_eur": 659.0,
           "cabin_prices": {
             "interior": 659.0,
@@ -21026,7 +21026,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:08Z",
+          "timestamp": "2026-12-12T22:50:43Z",
           "price_eur": 939.0,
           "cabin_prices": {
             "interior": 939.0,
@@ -21595,7 +21595,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:09Z",
+          "timestamp": "2026-12-12T22:50:44Z",
           "price_eur": 699.0,
           "cabin_prices": {
             "interior": 699.0,
@@ -22164,7 +22164,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:09Z",
+          "timestamp": "2026-12-12T22:50:44Z",
           "price_eur": 939.0,
           "cabin_prices": {
             "interior": 939.0,
@@ -22733,7 +22733,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:10Z",
+          "timestamp": "2026-12-12T22:50:46Z",
           "price_eur": 609.0,
           "cabin_prices": {
             "interior": 609.0,
@@ -23302,10 +23302,10 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:11Z",
-          "price_eur": 989.0,
+          "timestamp": "2026-12-12T22:50:47Z",
+          "price_eur": 979.0,
           "cabin_prices": {
-            "interior": 989.0,
+            "interior": 979.0,
             "exterior": 1079.0,
             "balcony": 1169.0,
             "suite": null
@@ -23319,9 +23319,9 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 989.0,
+              "price_eur": 979.0,
               "cabin_prices": {
-                "interior": 989.0,
+                "interior": 979.0,
                 "exterior": 1079.0,
                 "balcony": 1169.0,
                 "suite": null
@@ -23334,9 +23334,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1080.0,
+              "price_eur": 1070.0,
               "cabin_prices": {
-                "interior": 1080.0,
+                "interior": 1070.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -23871,7 +23871,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:12Z",
+          "timestamp": "2026-12-12T22:50:48Z",
           "price_eur": 989.0,
           "cabin_prices": {
             "interior": 989.0,
@@ -24440,12 +24440,12 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:13Z",
-          "price_eur": 769.0,
+          "timestamp": "2026-12-12T22:50:49Z",
+          "price_eur": 799.0,
           "cabin_prices": {
-            "interior": 769.0,
-            "exterior": 869.0,
-            "balcony": 1189.0,
+            "interior": 799.0,
+            "exterior": 899.0,
+            "balcony": 1239.0,
             "suite": null
           },
           "package_price_eur": null,
@@ -24457,11 +24457,11 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 769.0,
+              "price_eur": 799.0,
               "cabin_prices": {
-                "interior": 769.0,
-                "exterior": 869.0,
-                "balcony": 1189.0,
+                "interior": 799.0,
+                "exterior": 899.0,
+                "balcony": 1239.0,
                 "suite": null
               },
               "fare_type": "PROMOMKT",
@@ -24472,9 +24472,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 874.0,
+              "price_eur": 904.0,
               "cabin_prices": {
-                "interior": 874.0,
+                "interior": 904.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -25009,31 +25009,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:14Z",
-          "price_eur": 749.0,
+          "timestamp": "2026-12-12T22:50:50Z",
+          "price_eur": 709.0,
           "cabin_prices": {
-            "interior": 749.0,
-            "exterior": 909.0,
-            "balcony": 1269.0,
+            "interior": 709.0,
+            "exterior": 859.0,
+            "balcony": 1209.0,
             "suite": null
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 749.0,
+              "price_eur": 709.0,
               "cabin_prices": {
-                "interior": 749.0,
-                "exterior": 909.0,
-                "balcony": 1269.0,
+                "interior": 709.0,
+                "exterior": 859.0,
+                "balcony": 1209.0,
                 "suite": null
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -25041,9 +25041,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 854.0,
+              "price_eur": 814.0,
               "cabin_prices": {
-                "interior": 854.0,
+                "interior": 814.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -25578,13 +25578,13 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:14Z",
-          "price_eur": 639.0,
+          "timestamp": "2026-12-12T22:50:50Z",
+          "price_eur": 499.0,
           "cabin_prices": {
-            "interior": 639.0,
-            "exterior": 729.0,
-            "balcony": 789.0,
-            "suite": 1069.0
+            "interior": 499.0,
+            "exterior": 589.0,
+            "balcony": 649.0,
+            "suite": 929.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
@@ -25595,12 +25595,12 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 639.0,
+              "price_eur": 499.0,
               "cabin_prices": {
-                "interior": 639.0,
-                "exterior": 729.0,
-                "balcony": 789.0,
-                "suite": 1069.0
+                "interior": 499.0,
+                "exterior": 589.0,
+                "balcony": 649.0,
+                "suite": 929.0
               },
               "fare_type": "PROMOMKT",
               "filling_rate": null,
@@ -25610,9 +25610,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 744.0,
+              "price_eur": 604.0,
               "cabin_prices": {
-                "interior": 744.0,
+                "interior": 604.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -26147,13 +26147,13 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:15Z",
-          "price_eur": 379.0,
+          "timestamp": "2026-12-12T22:50:51Z",
+          "price_eur": 479.0,
           "cabin_prices": {
-            "interior": 379.0,
-            "exterior": 499.0,
-            "balcony": 569.0,
-            "suite": 929.0
+            "interior": 479.0,
+            "exterior": 599.0,
+            "balcony": 669.0,
+            "suite": 1029.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
@@ -26164,12 +26164,12 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 379.0,
+              "price_eur": 479.0,
               "cabin_prices": {
-                "interior": 379.0,
-                "exterior": 499.0,
-                "balcony": 569.0,
-                "suite": 929.0
+                "interior": 479.0,
+                "exterior": 599.0,
+                "balcony": 669.0,
+                "suite": 1029.0
               },
               "fare_type": "PROMOMKT",
               "filling_rate": null,
@@ -26179,9 +26179,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 484.0,
+              "price_eur": 584.0,
               "cabin_prices": {
-                "interior": 484.0,
+                "interior": 584.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -26716,13 +26716,13 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:15Z",
-          "price_eur": 699.0,
+          "timestamp": "2026-12-12T22:50:51Z",
+          "price_eur": 709.0,
           "cabin_prices": {
-            "interior": 699.0,
-            "exterior": 799.0,
-            "balcony": 879.0,
-            "suite": 1219.0
+            "interior": 709.0,
+            "exterior": 809.0,
+            "balcony": 889.0,
+            "suite": 1229.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
@@ -26733,12 +26733,12 @@
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 699.0,
+              "price_eur": 709.0,
               "cabin_prices": {
-                "interior": 699.0,
-                "exterior": 799.0,
-                "balcony": 879.0,
-                "suite": 1219.0
+                "interior": 709.0,
+                "exterior": 809.0,
+                "balcony": 889.0,
+                "suite": 1229.0
               },
               "fare_type": "PROMOMKT",
               "filling_rate": null,
@@ -26748,9 +26748,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 439.0,
+              "price_eur": 419.0,
               "cabin_prices": {
-                "interior": 439.0,
+                "interior": 419.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -27285,7 +27285,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:16Z",
+          "timestamp": "2026-12-12T22:50:52Z",
           "price_eur": 1159.0,
           "cabin_prices": {
             "interior": 1159.0,
@@ -27854,7 +27854,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:17Z",
+          "timestamp": "2026-12-12T22:50:53Z",
           "price_eur": 909.0,
           "cabin_prices": {
             "interior": 909.0,
@@ -28423,7 +28423,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:17Z",
+          "timestamp": "2026-12-12T22:50:53Z",
           "price_eur": 1419.0,
           "cabin_prices": {
             "interior": 1419.0,
@@ -28992,12 +28992,12 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:18Z",
+          "timestamp": "2026-12-12T22:50:54Z",
           "price_eur": 1289.0,
           "cabin_prices": {
             "interior": 1289.0,
             "exterior": 1369.0,
-            "balcony": 2029.0,
+            "balcony": 2019.0,
             "suite": 2219.0
           },
           "package_price_eur": null,
@@ -29013,7 +29013,7 @@
               "cabin_prices": {
                 "interior": 1289.0,
                 "exterior": 1369.0,
-                "balcony": 2029.0,
+                "balcony": 2019.0,
                 "suite": 2219.0
               },
               "fare_type": "EARLYBKG",
@@ -29561,7 +29561,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:19Z",
+          "timestamp": "2026-12-12T22:50:55Z",
           "price_eur": 1439.0,
           "cabin_prices": {
             "interior": 1439.0,
@@ -30130,31 +30130,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:19Z",
-          "price_eur": 1579.0,
+          "timestamp": "2026-12-12T22:50:55Z",
+          "price_eur": 1459.0,
           "cabin_prices": {
-            "interior": 1579.0,
-            "exterior": 1699.0,
-            "balcony": 1799.0,
-            "suite": 2229.0
+            "interior": 1459.0,
+            "exterior": 1569.0,
+            "balcony": 1669.0,
+            "suite": 2079.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 1579.0,
+              "price_eur": 1459.0,
               "cabin_prices": {
-                "interior": 1579.0,
-                "exterior": 1699.0,
-                "balcony": 1799.0,
-                "suite": 2229.0
+                "interior": 1459.0,
+                "exterior": 1569.0,
+                "balcony": 1669.0,
+                "suite": 2079.0
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -30162,9 +30162,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1696.0,
+              "price_eur": 1576.0,
               "cabin_prices": {
-                "interior": 1696.0,
+                "interior": 1576.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -30699,7 +30699,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:20Z",
+          "timestamp": "2026-12-12T22:50:56Z",
           "price_eur": 1009.0,
           "cabin_prices": {
             "interior": 1009.0,
@@ -31268,7 +31268,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:21Z",
+          "timestamp": "2026-12-12T22:50:58Z",
           "price_eur": 859.0,
           "cabin_prices": {
             "interior": 859.0,
@@ -31837,13 +31837,13 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:21Z",
+          "timestamp": "2026-12-12T22:50:58Z",
           "price_eur": 1019.0,
           "cabin_prices": {
             "interior": 1019.0,
             "exterior": 1179.0,
-            "balcony": 1269.0,
-            "suite": 1999.0
+            "balcony": 1259.0,
+            "suite": 1829.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
@@ -31858,8 +31858,8 @@
               "cabin_prices": {
                 "interior": 1019.0,
                 "exterior": 1179.0,
-                "balcony": 1269.0,
-                "suite": 1999.0
+                "balcony": 1259.0,
+                "suite": 1829.0
               },
               "fare_type": "EARLYBKG",
               "filling_rate": null,
@@ -32406,13 +32406,13 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:22Z",
+          "timestamp": "2026-12-12T22:50:59Z",
           "price_eur": 629.0,
           "cabin_prices": {
             "interior": 629.0,
-            "exterior": 789.0,
-            "balcony": 879.0,
-            "suite": 1769.0
+            "exterior": 769.0,
+            "balcony": 849.0,
+            "suite": 1629.0
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
@@ -32426,9 +32426,9 @@
               "price_eur": 629.0,
               "cabin_prices": {
                 "interior": 629.0,
-                "exterior": 789.0,
-                "balcony": 879.0,
-                "suite": 1769.0
+                "exterior": 769.0,
+                "balcony": 849.0,
+                "suite": 1629.0
               },
               "fare_type": "EARLYBKG",
               "filling_rate": null,
@@ -32975,7 +32975,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:23Z",
+          "timestamp": "2026-12-12T22:51:00Z",
           "price_eur": 1419.0,
           "cabin_prices": {
             "interior": 1419.0,
@@ -33544,31 +33544,31 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:25Z",
-          "price_eur": 1259.0,
+          "timestamp": "2026-12-12T22:51:02Z",
+          "price_eur": 1199.0,
           "cabin_prices": {
-            "interior": 1259.0,
-            "exterior": 1429.0,
-            "balcony": 1529.0,
+            "interior": 1199.0,
+            "exterior": 1349.0,
+            "balcony": 1439.0,
             "suite": null
           },
           "package_price_eur": null,
           "cabin_category": "INTERIOR",
-          "fare_type": "EARLYBKG",
+          "fare_type": "PROMOMKT",
           "filling_rate": null,
           "available": true,
           "status": "ok",
           "error": null,
           "sources": {
             "crocierissime": {
-              "price_eur": 1259.0,
+              "price_eur": 1199.0,
               "cabin_prices": {
-                "interior": 1259.0,
-                "exterior": 1429.0,
-                "balcony": 1529.0,
+                "interior": 1199.0,
+                "exterior": 1349.0,
+                "balcony": 1439.0,
                 "suite": null
               },
-              "fare_type": "EARLYBKG",
+              "fare_type": "PROMOMKT",
               "filling_rate": null,
               "available": true,
               "status": "ok",
@@ -33576,9 +33576,9 @@
               "error": null
             },
             "ticketcrociere": {
-              "price_eur": 1350.0,
+              "price_eur": 1290.0,
               "cabin_prices": {
-                "interior": 1350.0,
+                "interior": 1290.0,
                 "exterior": null,
                 "balcony": null,
                 "suite": null
@@ -34113,7 +34113,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:25Z",
+          "timestamp": "2026-12-12T22:51:02Z",
           "price_eur": 1129.0,
           "cabin_prices": {
             "interior": 1129.0,
@@ -34682,7 +34682,7 @@
         },
         {
           "date": "2026-12-12",
-          "timestamp": "2026-12-12T00:01:26Z",
+          "timestamp": "2026-12-12T22:51:03Z",
           "price_eur": 1029.0,
           "cabin_prices": {
             "interior": 1029.0,
