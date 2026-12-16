@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T02:43:58Z",
+  "updated_at": "2026-12-16T17:41:42Z",
   "cruises": {
     "costa-smeralda-luglio-2027": {
       "id": "costa-smeralda-luglio-2027",
@@ -879,7 +879,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:10Z",
+          "timestamp": "2026-12-16T17:40:51Z",
           "price_eur": 1129.0,
           "cabin_prices": {
             "interior": 1129.0,
@@ -1827,7 +1827,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:12Z",
+          "timestamp": "2026-12-16T17:40:53Z",
           "price_eur": 1079.0,
           "cabin_prices": {
             "interior": 1079.0,
@@ -2581,7 +2581,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:14Z",
+          "timestamp": "2026-12-16T17:40:55Z",
           "price_eur": 879.0,
           "cabin_prices": {
             "interior": 879.0,
@@ -3123,7 +3123,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:15Z",
+          "timestamp": "2026-12-16T17:40:56Z",
           "price_eur": 949.0,
           "cabin_prices": {
             "interior": 949.0,
@@ -4021,7 +4021,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:15Z",
+          "timestamp": "2026-12-16T17:40:56Z",
           "price_eur": 1219.0,
           "cabin_prices": {
             "interior": null,
@@ -4951,7 +4951,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:16Z",
+          "timestamp": "2026-12-16T17:40:58Z",
           "price_eur": 1299.0,
           "cabin_prices": {
             "interior": 1299.0,
@@ -5881,7 +5881,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:18Z",
+          "timestamp": "2026-12-16T17:40:59Z",
           "price_eur": 1029.0,
           "cabin_prices": {
             "interior": 1029.0,
@@ -6811,7 +6811,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:19Z",
+          "timestamp": "2026-12-16T17:41:00Z",
           "price_eur": 1479.0,
           "cabin_prices": {
             "interior": 1479.0,
@@ -7741,7 +7741,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:20Z",
+          "timestamp": "2026-12-16T17:41:01Z",
           "price_eur": 1099.0,
           "cabin_prices": {
             "interior": 1099.0,
@@ -8476,7 +8476,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:22Z",
+          "timestamp": "2026-12-16T17:41:03Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -9390,7 +9390,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:22Z",
+          "timestamp": "2026-12-16T17:41:04Z",
           "price_eur": 1349.0,
           "cabin_prices": {
             "interior": 1349.0,
@@ -10320,7 +10320,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:23Z",
+          "timestamp": "2026-12-16T17:41:05Z",
           "price_eur": 1249.0,
           "cabin_prices": {
             "interior": 1249.0,
@@ -11055,7 +11055,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:25Z",
+          "timestamp": "2026-12-16T17:41:06Z",
           "price_eur": 949.0,
           "cabin_prices": {
             "interior": 949.0,
@@ -11969,7 +11969,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:25Z",
+          "timestamp": "2026-12-16T17:41:07Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -12899,7 +12899,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:27Z",
+          "timestamp": "2026-12-16T17:41:08Z",
           "price_eur": 1139.0,
           "cabin_prices": {
             "interior": 1139.0,
@@ -13439,7 +13439,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:28Z",
+          "timestamp": "2026-12-16T17:41:09Z",
           "price_eur": 679.0,
           "cabin_prices": {
             "interior": 679.0,
@@ -14337,7 +14337,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:28Z",
+          "timestamp": "2026-12-16T17:41:10Z",
           "price_eur": 1079.0,
           "cabin_prices": {
             "interior": 1079.0,
@@ -15267,7 +15267,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:29Z",
+          "timestamp": "2026-12-16T17:41:10Z",
           "price_eur": 999.0,
           "cabin_prices": {
             "interior": 999.0,
@@ -16002,7 +16002,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:30Z",
+          "timestamp": "2026-12-16T17:41:11Z",
           "price_eur": 789.0,
           "cabin_prices": {
             "interior": 789.0,
@@ -16721,7 +16721,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:31Z",
+          "timestamp": "2026-12-16T17:41:12Z",
           "price_eur": 1179.0,
           "cabin_prices": {
             "interior": 1179.0,
@@ -17440,7 +17440,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:32Z",
+          "timestamp": "2026-12-16T17:41:13Z",
           "price_eur": 949.0,
           "cabin_prices": {
             "interior": 949.0,
@@ -18159,7 +18159,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:32Z",
+          "timestamp": "2026-12-16T17:41:13Z",
           "price_eur": 1539.0,
           "cabin_prices": {
             "interior": 1539.0,
@@ -18167,7 +18167,7 @@
             "balcony": 2109.0,
             "suite": 2329.0
           },
-          "package_price_eur": 1839.0,
+          "package_price_eur": 1739.0,
           "cabin_category": "INTERIOR",
           "fare_type": "PROMOMKT",
           "filling_rate": null,
@@ -18878,7 +18878,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:33Z",
+          "timestamp": "2026-12-16T17:41:14Z",
           "price_eur": 1139.0,
           "cabin_prices": {
             "interior": 1139.0,
@@ -19597,7 +19597,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:33Z",
+          "timestamp": "2026-12-16T17:41:15Z",
           "price_eur": 1059.0,
           "cabin_prices": {
             "interior": 1059.0,
@@ -20316,7 +20316,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:34Z",
+          "timestamp": "2026-12-16T17:41:16Z",
           "price_eur": 919.0,
           "cabin_prices": {
             "interior": 919.0,
@@ -21035,7 +21035,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:34Z",
+          "timestamp": "2026-12-16T17:41:16Z",
           "price_eur": 639.0,
           "cabin_prices": {
             "interior": 639.0,
@@ -21754,7 +21754,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:35Z",
+          "timestamp": "2026-12-16T17:41:17Z",
           "price_eur": 439.0,
           "cabin_prices": {
             "interior": 439.0,
@@ -22473,7 +22473,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:36Z",
+          "timestamp": "2026-12-16T17:41:18Z",
           "price_eur": 749.0,
           "cabin_prices": {
             "interior": 749.0,
@@ -23192,7 +23192,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:37Z",
+          "timestamp": "2026-12-16T17:41:19Z",
           "price_eur": 689.0,
           "cabin_prices": {
             "interior": 689.0,
@@ -23716,7 +23716,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:37Z",
+          "timestamp": "2026-12-16T17:41:19Z",
           "price_eur": 1109.0,
           "cabin_prices": {
             "interior": 1109.0,
@@ -24419,7 +24419,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:37Z",
+          "timestamp": "2026-12-16T17:41:20Z",
           "price_eur": 969.0,
           "cabin_prices": {
             "interior": 969.0,
@@ -25138,7 +25138,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:38Z",
+          "timestamp": "2026-12-16T17:41:21Z",
           "price_eur": 639.0,
           "cabin_prices": {
             "interior": 639.0,
@@ -25857,7 +25857,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:39Z",
+          "timestamp": "2026-12-16T17:41:22Z",
           "price_eur": 659.0,
           "cabin_prices": {
             "interior": 659.0,
@@ -26576,7 +26576,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:40Z",
+          "timestamp": "2026-12-16T17:41:23Z",
           "price_eur": 939.0,
           "cabin_prices": {
             "interior": 939.0,
@@ -27295,7 +27295,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:41Z",
+          "timestamp": "2026-12-16T17:41:24Z",
           "price_eur": 699.0,
           "cabin_prices": {
             "interior": 699.0,
@@ -28014,7 +28014,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:42Z",
+          "timestamp": "2026-12-16T17:41:24Z",
           "price_eur": 939.0,
           "cabin_prices": {
             "interior": 939.0,
@@ -28733,7 +28733,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:42Z",
+          "timestamp": "2026-12-16T17:41:25Z",
           "price_eur": 609.0,
           "cabin_prices": {
             "interior": 609.0,
@@ -29452,7 +29452,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:43Z",
+          "timestamp": "2026-12-16T17:41:26Z",
           "price_eur": 979.0,
           "cabin_prices": {
             "interior": 979.0,
@@ -30171,7 +30171,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:44Z",
+          "timestamp": "2026-12-16T17:41:27Z",
           "price_eur": 989.0,
           "cabin_prices": {
             "interior": 989.0,
@@ -30890,7 +30890,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:45Z",
+          "timestamp": "2026-12-16T17:41:28Z",
           "price_eur": 769.0,
           "cabin_prices": {
             "interior": 769.0,
@@ -31609,7 +31609,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:46Z",
+          "timestamp": "2026-12-16T17:41:29Z",
           "price_eur": 709.0,
           "cabin_prices": {
             "interior": 709.0,
@@ -32328,7 +32328,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:47Z",
+          "timestamp": "2026-12-16T17:41:29Z",
           "price_eur": 499.0,
           "cabin_prices": {
             "interior": 499.0,
@@ -33047,7 +33047,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:48Z",
+          "timestamp": "2026-12-16T17:41:30Z",
           "price_eur": 479.0,
           "cabin_prices": {
             "interior": 479.0,
@@ -33766,7 +33766,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:48Z",
+          "timestamp": "2026-12-16T17:41:31Z",
           "price_eur": 709.0,
           "cabin_prices": {
             "interior": 709.0,
@@ -33774,7 +33774,7 @@
             "balcony": 889.0,
             "suite": 1229.0
           },
-          "package_price_eur": 1902.0,
+          "package_price_eur": null,
           "cabin_category": "INTERIOR",
           "fare_type": "PROMOMKT",
           "filling_rate": null,
@@ -34485,7 +34485,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:49Z",
+          "timestamp": "2026-12-16T17:41:31Z",
           "price_eur": 1159.0,
           "cabin_prices": {
             "interior": 1159.0,
@@ -35204,7 +35204,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:50Z",
+          "timestamp": "2026-12-16T17:41:33Z",
           "price_eur": 909.0,
           "cabin_prices": {
             "interior": 909.0,
@@ -35923,7 +35923,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:50Z",
+          "timestamp": "2026-12-16T17:41:33Z",
           "price_eur": 1419.0,
           "cabin_prices": {
             "interior": 1419.0,
@@ -36642,7 +36642,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:51Z",
+          "timestamp": "2026-12-16T17:41:34Z",
           "price_eur": 1319.0,
           "cabin_prices": {
             "interior": 1319.0,
@@ -37361,7 +37361,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:51Z",
+          "timestamp": "2026-12-16T17:41:34Z",
           "price_eur": 1439.0,
           "cabin_prices": {
             "interior": 1439.0,
@@ -38080,7 +38080,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:52Z",
+          "timestamp": "2026-12-16T17:41:35Z",
           "price_eur": 1459.0,
           "cabin_prices": {
             "interior": 1459.0,
@@ -38799,7 +38799,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:52Z",
+          "timestamp": "2026-12-16T17:41:35Z",
           "price_eur": 1019.0,
           "cabin_prices": {
             "interior": 1019.0,
@@ -39518,7 +39518,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:53Z",
+          "timestamp": "2026-12-16T17:41:37Z",
           "price_eur": 859.0,
           "cabin_prices": {
             "interior": 859.0,
@@ -40237,7 +40237,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:53Z",
+          "timestamp": "2026-12-16T17:41:37Z",
           "price_eur": 1029.0,
           "cabin_prices": {
             "interior": 1029.0,
@@ -40245,7 +40245,7 @@
             "balcony": 1259.0,
             "suite": 1829.0
           },
-          "package_price_eur": 2103.0,
+          "package_price_eur": 2138.0,
           "cabin_category": "INTERIOR",
           "fare_type": "PROMOMKT",
           "filling_rate": null,
@@ -40956,7 +40956,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:54Z",
+          "timestamp": "2026-12-16T17:41:38Z",
           "price_eur": 629.0,
           "cabin_prices": {
             "interior": 629.0,
@@ -41675,7 +41675,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:55Z",
+          "timestamp": "2026-12-16T17:41:39Z",
           "price_eur": 1419.0,
           "cabin_prices": {
             "interior": 1419.0,
@@ -42394,7 +42394,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:57Z",
+          "timestamp": "2026-12-16T17:41:40Z",
           "price_eur": 1199.0,
           "cabin_prices": {
             "interior": 1199.0,
@@ -43113,7 +43113,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:57Z",
+          "timestamp": "2026-12-16T17:41:40Z",
           "price_eur": 1129.0,
           "cabin_prices": {
             "interior": 1129.0,
@@ -43832,7 +43832,7 @@
         },
         {
           "date": "2026-12-16",
-          "timestamp": "2026-12-16T02:43:58Z",
+          "timestamp": "2026-12-16T17:41:41Z",
           "price_eur": 1029.0,
           "cabin_prices": {
             "interior": 1029.0,
